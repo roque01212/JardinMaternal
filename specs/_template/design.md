@@ -16,4 +16,4 @@ Detallar quién puede leer y modificar cada recurso. Indicar cambios de esquema 
 
 ## Decisiones y pruebas
 
-Registrar alternativas, dependencias nuevas y su aprobación. Definir cómo se comprobará cada riesgo y cómo se revierte un cambio persistente.
+Registrar alternativas y explicar cómo se integran las tecnologías indicadas en la especificación. Definir cómo se comprobará cada riesgo y cómo se revierte un cambio persistente.

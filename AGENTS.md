@@ -6,6 +6,13 @@
 2. Trabajar en una sola especificación por vez. Si falta, partir de [las plantillas](specs/_template/spec.md) y acordar objetivo, alcance y criterios verificables antes de implementar.
 3. Explicar el plan antes de cambios que abarquen más de unos pocos archivos. Preguntar antes de instalar dependencias nuevas, incluidas las de desarrollo. Agrupar la consulta con el propósito de cada dependencia.
 
+## Tecnologías y dependencias
+
+- Consultar la [arquitectura](docs/ARCHITECTURE.md) y la fila de la entrega en la hoja de ruta. Comprobar lo que ya está disponible antes de proponer incorporaciones.
+- Completar siempre «Tecnologías y dependencias» en `spec.md`, incluso cuando solo se reutilice lo existente. Justificar cualquier cambio de etapa o herramienta y actualizar la decisión si se acuerda un cambio.
+- Pedir autorización para los paquetes nuevos de la entrega actual antes de ejecutar instalaciones o generadores que los añadan. La selección de tecnologías es independiente del permiso de instalación.
+- Registrar la configuración y el resultado de las comprobaciones de compatibilidad. Evitar instalar por adelantado herramientas de entregas futuras.
+
 ## Durante el trabajo
 
 - Responder en español, directo y sin relleno. Código, identificadores y commits en inglés. Comentarios, documentación e interfaz en español.

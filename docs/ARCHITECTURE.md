@@ -1,6 +1,28 @@
-# Arquitectura propuesta
+# Arquitectura y tecnologías
 
-La [decisión inicial](decisions/001-stack.md) está abierta. No se han instalado paquetes ni creado servicios.
+La [decisión técnica](decisions/001-stack.md) establece qué usaremos. La [hoja de ruta](ROADMAP.md) indica cuándo se incorpora o reutiliza cada tecnología. El [progreso](PROGRESS.md) registra lo que ya está implementado.
+
+## Herramientas y servicios elegidos
+
+| Tecnología | Función en el jardín | Primera entrega prevista |
+| --- | --- | --- |
+| Git y Markdown | Historial local y documentación SDD | 000 |
+| GitHub | Repositorio remoto y colaboración | Transversal, al autorizar el remoto |
+| Node.js y npm | Entorno de ejecución y gestión de dependencias | 001 |
+| Next.js (App Router) | Rutas públicas y panel de administración | 001 |
+| React | Componentes de la interfaz | 001 |
+| TypeScript | Tipos y comprobaciones del código | 001 |
+| Tailwind CSS | Estilos adaptables a celular y escritorio | 001 |
+| ESLint | Análisis estático del código | 001 |
+| Motion | Animaciones con alternativa de movimiento reducido | 002 |
+| Lucide React | Iconos de navegación y acciones | 002 |
+| Supabase Auth | Sesiones de la directora y del responsable técnico | 009 |
+| Supabase Database (PostgreSQL) | Perfiles y permisos en 009, contenido desde 011 | 009 |
+| shadcn/ui | Componentes del panel, incorporados según se necesiten | 010 |
+| Supabase Storage | Almacenamiento de fotografías | 012 |
+| Vercel | Alojamiento y despliegue autorizado | 016 |
+
+Una entrega puede necesitar configuración sin añadir paquetes. Por ejemplo, en 012 se revisará si el cliente de Supabase de 009 ya permite trabajar con Storage.
 
 ## Recorrido de una publicación
 

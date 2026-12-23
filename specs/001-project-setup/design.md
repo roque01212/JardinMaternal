@@ -2,7 +2,7 @@
 
 ## Base local
 
-Si se aprueba la [arquitectura](../../docs/ARCHITECTURE.md), utilizar npm y el enrutador App Router de Next.js con React, TypeScript estricto, Tailwind CSS y ESLint. Revisar primero las versiones locales de Node.js y npm y su compatibilidad con las versiones que se propongan. Preguntar por los paquetes concretos antes de instalarlos.
+Según la [arquitectura](../../docs/ARCHITECTURE.md), utilizar npm y el enrutador App Router de Next.js con React, TypeScript estricto, Tailwind CSS y ESLint. Revisar primero las versiones locales de Node.js y npm y su compatibilidad con las versiones que se propongan. Preguntar por los paquetes concretos antes de instalarlos.
 
 ## Integración en el repositorio existente
 

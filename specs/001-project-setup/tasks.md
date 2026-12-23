@@ -1,6 +1,6 @@
 # 001 · Tareas de configuración
 
-- [ ] Confirmar con Roque la [decisión de arquitectura](../../docs/decisions/001-stack.md) y registrarla.
+- [x] Registrar la [decisión de arquitectura](../../docs/decisions/001-stack.md) y las tecnologías de 001 en la [especificación](spec.md).
 - [ ] Revisar Node.js, npm y requisitos de compatibilidad. Presentar dependencias y solicitar aprobación antes de instalar.
 - [ ] AC1 — Configurar npm y generar el archivo de bloqueo.
 - [ ] AC2 — Preparar la raíz, el layout en español y estilos mínimos.

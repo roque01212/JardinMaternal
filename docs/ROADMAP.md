@@ -2,15 +2,17 @@
 
 El identificador de cada entrega es estable. Las etapas 0 a 2 conducen a la primera publicación. Las etapas 3 y 4 son opciones para evaluar con el jardín.
 
+**En todas las entregas** se mantienen Git y la documentación SDD en Markdown. GitHub se usará una vez autorizado el remoto. Consultar la [arquitectura](ARCHITECTURE.md) y completar «Tecnologías y dependencias» antes de implementar. La columna de tecnologías describe el uso previsto. Las nuevas instalaciones se consultan con Roque.
+
 ## Etapa 0 · Fundación
 
 Objetivo. Poder retomar el proyecto, ejecutar una base técnica y revisar su identidad visual.
 
-| ID | Entrega | Estado |
-| --- | --- | --- |
-| 000 | Documentación SDD y repositorio local | Completada |
-| [001](../specs/001-project-setup/spec.md) | Configuración técnica del proyecto | Especificada, pendiente de aprobación técnica |
-| 002 | Sistema de diseño basado en la propuesta elegida | Pendiente |
+| ID | Entrega | Tecnologías y uso previsto | Estado |
+| --- | --- | --- | --- |
+| 000 | Documentación SDD y repositorio local | Git local y Markdown para SDD | Completada |
+| [001](../specs/001-project-setup/spec.md) | Configuración técnica del proyecto | Incorporar Next.js (App Router), React, TypeScript, Tailwind CSS y ESLint con Node.js y npm | Pendiente de autorizar la instalación |
+| 002 | Sistema de diseño basado en la propuesta elegida | Incorporar Lucide React y Motion al sistema de diseño | Pendiente |
 
 Cierre. Documentación navegable, aplicación reproducible desde una copia limpia y muestra de estilos revisada en escritorio y celular.
 
@@ -18,14 +20,14 @@ Cierre. Documentación navegable, aplicación reproducible desde una copia limpi
 
 Objetivo. Validar la experiencia de las familias con contenido de ejemplo reemplazable.
 
-| ID | Entrega | Estado |
-| --- | --- | --- |
-| 003 | Navegación y portada | Pendiente |
-| 004 | Nosotros y propuesta educativa | Pendiente |
-| 005 | Salas | Pendiente |
-| 006 | Galería pública y visor | Pendiente |
-| 007 | Novedades | Pendiente |
-| 008 | Inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página | Pendiente |
+| ID | Entrega | Tecnologías y uso previsto | Estado |
+| --- | --- | --- | --- |
+| 003 | Navegación y portada | Usar componentes, iconos y animaciones de 002 | Pendiente |
+| 004 | Nosotros y propuesta educativa | Reutilizar estilos y componentes de 002 | Pendiente |
+| 005 | Salas | Reutilizar componentes React y estilos de 002 | Pendiente |
+| 006 | Galería pública y visor | Usar React, Lucide React y Motion con fotos de ejemplo | Pendiente |
+| 007 | Novedades | Reutilizar rutas de Next.js y componentes de React | Pendiente |
+| 008 | Inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página | Usar el sistema de diseño y enlaces de contacto | Pendiente |
 
 Cierre. Recorrido completo desde la portada hasta una consulta, revisión de cada sección en ambos tamaños, navegación por teclado y estados sin contenido comprobados.
 
@@ -33,22 +35,24 @@ Cierre. Recorrido completo desde la portada hasta una consulta, revisión de cad
 
 Objetivo. Dar autonomía de edición a la directora y control de los ajustes al responsable técnico.
 
-| ID | Entrega | Estado |
-| --- | --- | --- |
-| 009 | Inicio de sesión, dos cuentas y permisos | Pendiente |
-| 010 | Panel de administración | Pendiente |
-| 011 | Edición de contenido institucional | Pendiente |
-| 012 | Carga múltiple, optimización y gestión de fotos | Pendiente |
-| 013 | Álbumes, orden, portada y publicación | Pendiente |
-| 014 | Administración de novedades | Pendiente |
-| 015 | Estado de inscripciones y datos de contacto | Pendiente |
-| 016 | Pruebas integrales, SEO y publicación autorizada | Pendiente |
+| ID | Entrega | Tecnologías y uso previsto | Estado |
+| --- | --- | --- | --- |
+| 009 | Inicio de sesión, dos cuentas y permisos | Incorporar Supabase Auth y Supabase Database (PostgreSQL) | Pendiente |
+| 010 | Panel de administración | Incorporar componentes de shadcn/ui y reutilizar Lucide React | Pendiente |
+| 011 | Edición de contenido institucional | Reutilizar Supabase Database para los textos y las salas | Pendiente |
+| 012 | Carga múltiple, optimización y gestión de fotos | Incorporar Supabase Storage y vincular archivos con Database | Pendiente |
+| 013 | Álbumes, orden, portada y publicación | Integrar Storage, Database y Auth en el panel | Pendiente |
+| 014 | Administración de novedades | Reutilizar el editor, Database y Storage | Pendiente |
+| 015 | Estado de inscripciones y datos de contacto | Reutilizar el panel, Auth y Database | Pendiente |
+| 016 | Pruebas integrales, SEO y publicación autorizada | Configurar Vercel para el despliegue autorizado | Pendiente |
 
 Cierre. La directora completa una edición y publica y retira un álbum. Se comprueban los permisos, se sustituyen los datos de prueba y se verifica el sitio publicado tras la autorización del jardín.
 
 ## Etapa 3 · Portal de familias (por confirmar)
 
 Objetivo. Compartir información exclusivamente con las familias correspondientes.
+
+Se prevé reutilizar Next.js, Supabase Auth para las familias, Database para las asignaciones y Storage para fotos privadas. Las dependencias adicionales se evaluarán en cada especificación.
 
 - 017 Acceso de familias.
 - 018 Asignación a salas y ciclos lectivos.
@@ -61,6 +65,8 @@ Cierre si se aprueba. Comprobar que una familia puede consultar su contenido y q
 ## Etapa 4 · Gestión institucional (por confirmar)
 
 Objetivo. Digitalizar los procesos que la dirección decida incorporar.
+
+Se prevé reutilizar el panel con shadcn/ui, Supabase Auth y Database. Cualquier integración externa se evaluará al definir el proceso correspondiente.
 
 - 022 Preinscripciones.
 - 023 Gestión de alumnos.

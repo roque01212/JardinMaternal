@@ -2,11 +2,11 @@
 
 **Última entrega — 000, 23 de diciembre de 2026.** Fundación documental SDD y repositorio local en `main`. El proyecto conserva las tres propuestas visuales fuera de Git. Sin aplicación, servicios configurados ni dependencias instaladas.
 
-**Próximo paso — [001, configuración inicial](../specs/001-project-setup/spec.md).** Revisar la [propuesta técnica](decisions/001-stack.md) con Roque y acordar la lista de dependencias antes de instalar. Seguir la [lista de tareas](../specs/001-project-setup/tasks.md). La especificación está escrita y su ejecución sigue pendiente.
+**Próximo paso — [001, configuración inicial](../specs/001-project-setup/spec.md).** Con la [selección de tecnologías](decisions/001-stack.md) acordada, comprobar Node.js y npm y presentar los paquetes concretos de 001 a Roque para autorizar la instalación. Seguir la [lista de tareas](../specs/001-project-setup/tasks.md). La especificación está escrita y su ejecución sigue pendiente.
 
 ## Decisiones abiertas
 
-- Para 001, confirmar el stack. Si se pretende incluir álbumes privados en el primer lanzamiento, revisar el alcance de la etapa 2.
+- La primera publicación contempla solo fotos públicas autorizadas. Si se necesitan álbumes privados desde el lanzamiento, revisar el alcance de la etapa 2.
 - Para 002, elegir la dirección visual a partir de [las maquetas](DESIGN-SYSTEM.md).
 - Antes de 016, confirmar con la directora los datos institucionales y el material autorizado.
 
