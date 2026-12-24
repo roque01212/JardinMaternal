@@ -11,7 +11,7 @@ Objetivo. Poder retomar el proyecto, ejecutar una base técnica y revisar su ide
 | ID | Entrega | Tecnologías y uso previsto | Estado |
 | --- | --- | --- | --- |
 | 000 | Documentación SDD y repositorio local | Git local y Markdown para SDD | Completada |
-| [001](../specs/001-project-setup/spec.md) | Configuración técnica del proyecto | Incorporar Next.js (App Router), React, TypeScript, Tailwind CSS y ESLint con Node.js y npm | Pendiente de autorizar la instalación |
+| [001](../specs/001-project-setup/spec.md) | Configuración técnica del proyecto | Next.js (App Router), React, TypeScript, Tailwind CSS y ESLint con Node.js y npm | [Completada](../specs/001-project-setup/verification.md) |
 | 002 | Sistema de diseño basado en la propuesta elegida | Incorporar Lucide React y Motion al sistema de diseño | Pendiente |
 
 Cierre. Documentación navegable, aplicación reproducible desde una copia limpia y muestra de estilos revisada en escritorio y celular.
