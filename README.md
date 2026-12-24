@@ -2,7 +2,33 @@
 
 Sitio institucional y panel de administración para que la directora pueda actualizar la información del jardín sin editar código.
 
-**Estado inicial.** Se está definiendo el producto mediante desarrollo guiado por especificaciones (SDD). La etapa 000 solo contiene documentos y configuración de Git. Todavía no hay una aplicación ejecutable ni dependencias instaladas.
+La [entrega 001](specs/001-project-setup/spec.md) contiene la base local de Next.js. La página inicial solo muestra el nombre del jardín. Funciona sin claves, fotos ni servicios externos.
+
+## Ejecutar desde una copia limpia
+
+Usar Node.js 24.19.0 y npm 11.17.0, las versiones verificadas en Windows x64. Abrir una terminal en la raíz del repositorio. En PowerShell, si la política de ejecución bloquea `npm.ps1`, sustituir `npm` por `npm.cmd` en todos los comandos.
+
+```sh
+node --version
+npm --version
+npm ci
+npm run dev
+```
+
+Abrir [la página local](http://127.0.0.1:3000/) y comprobar que aparece «Jardín Maternal Ángel de la Guarda». Si el puerto está ocupado, usar el que indique la terminal. Detener el servidor con Ctrl+C.
+
+## Validar y probar la compilación
+
+```sh
+npm run typecheck
+npm run lint
+npm run build
+npm start
+```
+
+Los tres primeros comandos generan y comprueban tipos, analizan el código y compilan la aplicación. El último sirve esa compilación en [la misma dirección local](http://127.0.0.1:3000/). Detenerlo con Ctrl+C.
+
+La próxima entrega es **002, sistema de diseño**. Antes de implementarla hay que revisar la base con Roque y elegir la dirección visual.
 
 ## Retomar el trabajo
 
