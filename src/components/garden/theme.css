@@ -1,0 +1,144 @@
+@font-face {
+  font-family: Fredoka;
+  src: url("@fontsource-variable/fredoka/files/fredoka-latin-wght-normal.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nunito Sans";
+  src: url("@fontsource-variable/nunito-sans/files/nunito-sans-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 1000;
+  font-display: swap;
+}
+
+.garden {
+  --blue: #064ba8;
+  --turquoise: #009bb3;
+  --ink: #17365d;
+  --sky: #effbff;
+  --sun: #ffd966;
+  --white: #fff;
+  --teal: #007283;
+  --heading-font: Fredoka, "Trebuchet MS", sans-serif;
+  --reading-font: "Nunito Sans", system-ui, sans-serif;
+  --gap: clamp(1rem, 2vw, 2rem);
+  --section-space: clamp(3rem, 6vw, 5rem);
+  --gutter: clamp(1rem, 5vw, 5rem);
+  --pill: 99rem;
+  --lift: 0 5px 0 #00377e;
+  color: var(--ink);
+  background: var(--white);
+  font: 400 clamp(1rem, 1.45vw, 1.25rem)/1.5 var(--reading-font);
+}
+
+.garden-container {
+  width: min(1280px, 100% - 2 * var(--gutter));
+  margin-inline: auto;
+}
+
+.garden-title, .garden-heading, .garden-subtitle {
+  font-family: var(--heading-font);
+  color: var(--blue);
+  text-wrap: balance;
+}
+
+.garden-title {
+  font-size: clamp(2.5rem, 5.8vw, 5rem);
+  line-height: .99;
+  font-weight: 700;
+  letter-spacing: -.025em;
+}
+
+.garden-heading {
+  font-size: clamp(2rem, 3.6vw, 3.25rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.garden-subtitle {
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.garden :focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 5px;
+  box-shadow: 0 0 0 5px var(--white);
+}
+
+.garden-action {
+  display: inline-flex;
+  gap: .65rem;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: .8rem clamp(1.2rem, 2.4vw, 2rem);
+  border: 2px solid var(--blue);
+  border-radius: var(--pill);
+  background: var(--blue);
+  color: var(--white);
+  font: 800 clamp(1rem, 1.5vw, 1.125rem)/1.25 var(--reading-font);
+  cursor: pointer;
+  box-shadow: var(--lift);
+  transition: background-color 180ms, transform 180ms, box-shadow 180ms;
+}
+
+.garden-action.secondary {
+  color: var(--blue);
+  background: var(--white);
+  box-shadow: none;
+}
+
+.garden-action:not(:disabled):hover {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--white);
+  transform: translateY(-2px);
+}
+
+.garden-action:not(:disabled):active {
+  transform: translateY(3px);
+  box-shadow: none;
+}
+
+.garden-action:disabled {
+  color: #465a70;
+  background: #e0e8f0;
+  border-color: transparent;
+  box-shadow: none;
+  cursor: not-allowed;
+}
+
+.garden .garden-action:focus-visible {
+  box-shadow: 0 0 0 5px var(--white);
+}
+
+.cloud-frame {
+  aspect-ratio: 1;
+  padding: 2.8%;
+  background: var(--white);
+  mask: url("./art/cloud.svg") center / contain no-repeat;
+}
+
+.cloud-frame img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  mask: inherit;
+}
+
+.cloud-divider {
+  display: block;
+  width: 100%;
+  height: clamp(65px, 10vw, 150px);
+  color: var(--white);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .garden .garden-action, .garden .angel-flight {
+    transition: none;
+    transform: none !important;
+  }
+}
