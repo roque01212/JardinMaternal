@@ -1,10 +1,9 @@
 import { notFound } from "next/navigation";
 import { ArrowUp, BookOpen, Heart, MessageCircle, Music, Sun } from "lucide-react";
 import { Button, ButtonLink, Container, SectionHeading } from "../../components/garden/controls";
-import { AngelFlight } from "../../components/garden/flight";
-import { CloudDivider, CloudFrame, StarDecoration } from "../../components/garden/illustrations";
+import { AngelIllustration, CloudDivider, CloudFrame, StarDecoration } from "../../components/garden/illustrations";
 import fishing from "../../components/garden/art/fishing.webp";
-import { MotionExample, VacancyExample } from "./examples";
+import { MotionExample, SceneControls, VacancyExample } from "./examples";
 import "../../components/garden/theme.css";
 import "./preview.css";
 
@@ -35,9 +34,10 @@ export default function DesignPreview() {
               <a href="#botones">Botones</a>
               <a href="#movimiento">Movimiento</a>
             </nav>
+            <SceneControls />
           </header>
           <div className="scene">
-            <AngelFlight />
+            <div className="angel-flight"><AngelIllustration /></div>
             <div className="introduction">
               <h1 className="garden-title"><span>Jardín Maternal</span>{" "}Ángel de la Guarda</h1>
               <svg viewBox="0 0 260 22" aria-hidden="true">

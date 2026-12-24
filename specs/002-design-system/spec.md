@@ -9,6 +9,7 @@ Como responsable del sitio quiero revisar una muestra de la identidad del jardí
 ## Alcance
 
 - Propuesta B, Mundo de fantasía. Muestra en `/diseno` solo en desarrollo, con tipografía, paleta, botones, iconos, movimiento, angelito y pesca ilustrada.
+- Ampliación de AC6. Probar flotación y titileo continuos con dos capas de nubes lentas. Permitir pausar el conjunto y comparar la escena con las nubes quietas.
 - Se conserva la raíz de 001. Quedan fuera navegación, portada definitiva, contacto real, fotos privadas y publicación.
 - La dirección B está elegida. Revisar con Roque la raíz de 001 y la muestra antes de avanzar a 003.
 
@@ -29,7 +30,7 @@ Next.js 16.5.3, React 19.3.1, TypeScript 6.0.3, Tailwind CSS 4.3.5 y ESLint 10 s
 
 ### Instalación y configuración
 
-Se solicitó autorización conjunta y se ejecutó la instalación aprobada con versiones exactas. Se conservó el archivo de bloqueo y se cargan solo los subconjuntos latinos. Sin servicios nuevos.
+Se solicitó autorización conjunta y se ejecutó la instalación aprobada con versiones exactas. Se conservó el archivo de bloqueo y se cargan solo los subconjuntos latinos. La ampliación de movimiento reutiliza React, Lucide y animaciones CSS sin paquetes ni servicios nuevos.
 
 ### Verificación de compatibilidad
 
@@ -44,7 +45,7 @@ Confirmar pares React y React DOM, revisar el árbol de npm y repetir instalaci�
 | AC3 | Abrir la ruta en desarrollo y producción | Escena B original en desarrollo, 404 en producción y raíz intacta. |
 | AC4 | Revisar a 320, 390, 768 y 1440 px | Sin desborde ni superposición de contenido. |
 | AC5 | Recorrer con teclado y medir controles | Foco visible, contraste de texto normal ≥4,5 a 1 y acciones ≥44 px. |
-| AC6 | Activar movimiento reducido | Se omiten desplazamientos y transiciones sin perder información. |
+| AC6 | Observar la escena, alternar las nubes, pausar y reanudar con teclado y activar movimiento reducido | Ángel y estrellas se mueven con suavidad. Las nubes se pueden detener por separado. La pausa conserva la posición y la preferencia reducida evita la animación. Texto y pesca permanecen fijos. |
 | AC7 | Ejecutar pruebas en copia limpia | Instalación, tipos, lint y compilación correctos. |
 | AC8 | Presentar la muestra a Roque | Registrar su respuesta antes de iniciar 003. |
 

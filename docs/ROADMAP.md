@@ -12,7 +12,7 @@ Objetivo. Poder retomar el proyecto, ejecutar una base técnica y revisar su ide
 | --- | --- | --- | --- |
 | 000 | Documentación SDD y repositorio local | Git local y Markdown para SDD | Completada |
 | [001](../specs/001-project-setup/spec.md) | Configuración técnica del proyecto | Next.js (App Router), React, TypeScript, Tailwind CSS y ESLint con Node.js y npm | [Completada](../specs/001-project-setup/verification.md) |
-| [002](../specs/002-design-system/spec.md) | Sistema de diseño de la propuesta B | Lucide React, Motion y Fontsource Variable | [Revisión visual pendiente](../specs/002-design-system/verification.md) |
+| [002](../specs/002-design-system/spec.md) | Sistema de diseño de la propuesta B | Lucide React, Motion, animaciones CSS y Fontsource Variable | [Revisión visual y movimiento de nubes pendientes de aprobación](../specs/002-design-system/verification.md) |
 
 Cierre. Documentación navegable, aplicación reproducible desde una copia limpia y muestra de estilos revisada en escritorio y celular.
 

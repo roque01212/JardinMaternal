@@ -31,6 +31,10 @@ Roque eligió B con el angelito protagonista, cielo celeste, estrellas y nubes. 
 
 Usar los componentes de `src/components/garden`, importar `theme.css` y aplicar la clase `garden` al contenedor raíz. Las variables se limitan a ese ámbito. El ancho máximo es de 1280 px. Los títulos usan Fredoka de 40 a 80 px en peso 700, las secciones de 32 a 52 px en 600 y los subtítulos de 24 a 32 px en 500. Nunito Sans cubre lectura de 16 a 20 px en 400 y acciones de 16 a 18 px en 800.
 
-Reservar el amarillo y el turquesa claro para acentos. Usar `Button` para acciones y `ButtonLink` para destinos. Las transiciones duran 180 ms y la entrada del ángel 650 ms. Con movimiento reducido se muestra la ilustración quieta.
+Reservar el amarillo y el turquesa claro para acentos. Usar `Button` para acciones y `ButtonLink` para destinos. Las transiciones duran 180 ms. La demostración manual del vuelo dura 650 ms.
+
+En la escena de prueba el ángel flota 10 px en ciclos de 5 s con una inclinación de ±2°. La estrella junto a su mano tiene un resplandor suave y las otras cuatro titilan a ritmos distintos. Las dos capas inferiores de nubes se desplazan lateralmente en ciclos de 22 y 29 s. El texto y el marco del juego de pesca quedan fijos.
+
+El interruptor «Nubes» permite comparar el resultado con y sin desplazamiento. La pausa detiene la escena completa y conserva la elección de nubes al reanudar. Los ajustes duran hasta recargar. Con movimiento reducido la escena queda quieta y se ocultan sus controles.
 
 En escritorio y celular comprobar la legibilidad, el contraste, el foco de teclado y el recorte de fotos. Priorizar el nombre del jardín y «Consultar vacantes». Respetar la preferencia de movimiento reducido.

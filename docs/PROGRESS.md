@@ -7,7 +7,7 @@
 ## Decisiones abiertas
 
 - La primera publicación contempla solo fotos públicas autorizadas. Si se necesitan álbumes privados desde el lanzamiento, revisar el alcance de la etapa 2.
-- Confirmar la revisión visual de 001 y 002 y anotar ajustes a la [guía visual](DESIGN-SYSTEM.md).
+- Confirmar la revisión visual de 001 y 002. En [la muestra](http://127.0.0.1:3000/diseno), probar el interruptor «Nubes» y decidir si se conserva su movimiento junto al del ángel y las estrellas.
 - Antes de 016, confirmar con la directora los datos institucionales y el material autorizado.
 
 ## Para retomar en otra sesión
