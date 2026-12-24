@@ -16,6 +16,7 @@ La [decisión técnica](decisions/001-stack.md) establece qué usaremos. La [hoj
 | ESLint | Análisis estático del código | 001 |
 | Motion | Animaciones con alternativa de movimiento reducido | 002 |
 | Lucide React | Iconos de navegación y acciones | 002 |
+| Fontsource Variable | Fredoka y Nunito Sans locales para títulos, lectura y acciones | 002 |
 | Supabase Auth | Sesiones de la directora y del responsable técnico | 009 |
 | Supabase Database (PostgreSQL) | Perfiles y permisos en 009, contenido desde 011 | 009 |
 | shadcn/ui | Componentes del panel, incorporados según se necesiten | 010 |

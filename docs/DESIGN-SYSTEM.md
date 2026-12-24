@@ -1,4 +1,4 @@
-# Guía visual inicial
+# Guía visual · Mundo de fantasía
 
 ## Referencias locales
 
@@ -13,19 +13,24 @@ Las maquetas son imágenes conceptuales de 1536 × 1024 px. Se recrearon element
 | `propuestas/b-mundo-de-fantasia.png` | Angelito ilustrado, nubes, estrellas y texto central. |
 | `propuestas/c-educativo-boutique.png` | Composición editorial y fotografía panorámica. |
 
-## Paleta de partida
+## Paleta de 002
 
 | Color | Valor aproximado | Uso |
 | --- | --- | --- |
 | Azul Francia | `#064BA8` | Titulares y acciones principales |
 | Turquesa | `#009BB3` | Formas y acentos |
+| Turquesa oscuro | `#007283` | Subtítulos sobre blanco e iconos |
 | Azul profundo | `#17365D` | Texto |
 | Celeste claro | `#EFFBFF` | Fondo secundario |
 | Blanco | `#FFFFFF` | Fondo principal |
 | Amarillo pastel | `#FFD966` | Detalles ilustrados |
 
-## Decisión pendiente para 002
+## Dirección elegida para 002
 
-Comparar A, B y C. Como punto de partida, evaluar A con el angelito de B como detalle secundario. Probar Fredoka para títulos y Nunito Sans para lectura. La combinación y las fuentes siguen pendientes de revisión.
+Roque eligió B con el angelito protagonista, cielo celeste, estrellas y nubes. La [muestra de desarrollo](http://127.0.0.1:3000/diseno) usa dos ilustraciones originales generadas para 002, con un juego de pesca en papel dentro de un marco de nube. La revisión visual de la implementación sigue pendiente.
+
+Usar los componentes de `src/components/garden`, importar `theme.css` y aplicar la clase `garden` al contenedor raíz. Las variables se limitan a ese ámbito. El ancho máximo es de 1280 px. Los títulos usan Fredoka de 40 a 80 px en peso 700, las secciones de 32 a 52 px en 600 y los subtítulos de 24 a 32 px en 500. Nunito Sans cubre lectura de 16 a 20 px en 400 y acciones de 16 a 18 px en 800.
+
+Reservar el amarillo y el turquesa claro para acentos. Usar `Button` para acciones y `ButtonLink` para destinos. Las transiciones duran 180 ms y la entrada del ángel 650 ms. Con movimiento reducido se muestra la ilustración quieta.
 
 En escritorio y celular comprobar la legibilidad, el contraste, el foco de teclado y el recorte de fotos. Priorizar el nombre del jardín y «Consultar vacantes». Respetar la preferencia de movimiento reducido.

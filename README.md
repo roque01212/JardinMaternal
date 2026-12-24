@@ -28,7 +28,9 @@ npm start
 
 Los tres primeros comandos generan y comprueban tipos, analizan el código y compilan la aplicación. El último sirve esa compilación en [la misma dirección local](http://127.0.0.1:3000/). Detenerlo con Ctrl+C.
 
-La próxima entrega es **002, sistema de diseño**. Antes de implementarla hay que revisar la base con Roque y elegir la dirección visual.
+## Revisar el sistema de diseño
+
+Con `npm run dev`, abrir [la guía de estilos](http://127.0.0.1:3000/diseno). La consulta de vacantes solo muestra un aviso local. Con `npm start`, la ruta devuelve 404. La [entrega 002](specs/002-design-system/spec.md) espera revisión visual de Roque antes de pasar a **003, navegación y portada**.
 
 ## Retomar el trabajo
 
