@@ -1,5 +1,6 @@
+import { About } from "../components/home/about";
 import { getHomeContent, type HomeContent } from "../content/home";
-import { Container, SectionHeading } from "../components/garden/controls";
+import { Container } from "../components/garden/controls";
 import { AngelIllustration } from "../components/garden/illustrations";
 import { GardenScene } from "../components/garden/scene";
 import { SiteHeader } from "../components/home/header";
@@ -28,12 +29,11 @@ function SectionPreviews({ previews }: Pick<HomeContent, "previews">) {
   return (
     <section className="section-previews">
       <Container>
-        <SectionHeading>¿Por qué elegirnos?</SectionHeading>
         <div className="preview-list">
           {previews.map(({ id, title, description }) => (
             <article key={id}>
               <PreviewArt id={id} />
-              <h3 className="garden-subtitle" id={id} tabIndex={-1}>{title}</h3>
+              <h2 className="garden-subtitle" id={id} tabIndex={-1}>{title}</h2>
               <p>{description}</p>
             </article>
           ))}
@@ -47,6 +47,7 @@ function SectionPreviews({ previews }: Pick<HomeContent, "previews">) {
 export default function Home() {
   const content = getHomeContent();
   const destinations = [{ id: "inicio", title: "Inicio" },
+    { id: "nosotros", title: content.about.title },
     ...content.previews.map(({ id, title }) => ({ id, title }))];
 
   return (
@@ -56,6 +57,7 @@ export default function Home() {
           logo={<GardenLogo category={content.category} name={content.name} />} />
         <main id="inicio" tabIndex={-1}>
           <GardenScene content={content} action={<VacancyButton />} />
+          <About about={content.about} />
           <SectionPreviews previews={content.previews} />
         </main>
       </VacancyDialog>

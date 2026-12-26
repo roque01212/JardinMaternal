@@ -22,6 +22,15 @@ uploads/
 !/src/components/garden/art/angel.webp
 !/src/components/garden/art/fishing.webp
 
+# Recursos generados para 004, sin fotos privadas.
+!/src/components/home/art/care.webp
+!/src/components/home/art/play.webp
+!/src/components/home/art/art.webp
+!/src/components/home/art/growth.webp
+!/src/components/home/art/family.webp
+!/src/components/home/art/rest.webp
+!/src/components/home/art/room.webp
+
 # Credenciales y configuración local. La plantilla solo admite valores ficticios.
 .env
 .env.*

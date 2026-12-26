@@ -23,7 +23,7 @@ Objetivo. Validar la experiencia de las familias con contenido de ejemplo reempl
 | ID | Entrega | Tecnologías y uso previsto | Estado |
 | --- | --- | --- | --- |
 | [003](../specs/003-navigation-hero/spec.md) | Navegación y portada | Usar componentes, iconos y animaciones de 002 | [Completada](../specs/003-navigation-hero/verification.md) |
-| 004 | Nosotros y propuesta educativa | Reutilizar estilos y componentes de 002 | Pendiente |
+| [004](../specs/004-about-education/spec.md) | Nosotros y propuesta educativa | Reutilizar estilos y componentes de 002 | [Completada](../specs/004-about-education/verification.md) |
 | 005 | Salas | Reutilizar componentes React y estilos de 002 | Pendiente |
 | 006 | Galería pública y visor | Usar React, Lucide React y Motion con fotos de ejemplo | Pendiente |
 | 007 | Novedades | Reutilizar rutas de Next.js y componentes de React | Pendiente |

@@ -1,0 +1,87 @@
+.about {
+  padding-top: clamp(2rem, 4vw, 4rem);
+  background: linear-gradient(white 30%, var(--sky));
+}
+
+.about-intro {
+  display: grid;
+  align-items: center;
+  gap: clamp(2rem, 5vw, 5rem);
+  max-width: 1180px;
+  margin-inline: auto;
+}
+
+#nosotros {
+  scroll-margin-top: calc(var(--compact-height) + 2rem);
+  width: fit-content;
+}
+
+.about-intro p { margin-top: 1rem; max-width: 60ch; }
+.about-intro > div:only-child { grid-column: 1 / -1; margin-inline: auto; }
+.room-frame {
+  border-radius: 52% 48% 44% 56% / 52% 38% 62% 48%;
+  background: #bcefff;
+  transform: rotate(-5deg);
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+}
+
+.room-frame img {
+  width: 100%;
+  border-radius: inherit;
+  border: 6px solid white;
+  transform: rotate(5deg);
+  box-shadow: 0 6px 18px #17365d17;
+}
+
+.proposal { text-align: center; margin-top: var(--section-space); }
+.pillars {
+  display: grid;
+  gap: 3rem 2rem;
+  margin: 2.5rem auto 0;
+  max-width: 1200px;
+}
+
+.pillars p { text-wrap: balance; max-width: 32ch; margin: .6rem auto 0; }
+.pillar-art {
+  position: relative;
+  width: 150px;
+  margin: 0 auto .75rem;
+}
+
+.pillar-art::before {
+  content: "";
+  position: absolute;
+  inset: 14% -9% 2%;
+  border-radius: 60% 40% 49% 51% / 60% 57% 43% 40%;
+  background: #ffe3df;
+  transform: rotate(-9deg);
+}
+
+.pillars li:nth-child(even) .pillar-art::before { transform: scaleX(-1) rotate(-9deg); }
+.pillars li:nth-child(2) .pillar-art::before { background: #ceefff; }
+.pillars li:nth-child(3) .pillar-art::before { background: #fff0ba; }
+.pillars li:nth-child(4) .pillar-art::before { background: #d7f4d9; }
+.pillars li:nth-child(5) .pillar-art::before { background: #ffe6c9; }
+.pillars li:nth-child(6) .pillar-art::before { background: #e5e2ff; }
+.pillar-art > div { position: relative; }
+.hills { width: 100%; height: clamp(48px, 8vw, 140px); margin-top: 2rem; }
+
+@media (min-width: 768px) {
+  .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1024px) {
+  .about-intro { grid-template-columns: 1fr 1fr; }
+  .pillars { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pillar-art, .pillar-art > div { opacity: 1 !important; transform: none !important; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .pillar-art img { transition: transform 180ms; }
+  .pillar-art:active img { transform: translateY(-6px); }
+}

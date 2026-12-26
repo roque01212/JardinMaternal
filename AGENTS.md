@@ -13,6 +13,10 @@
 - Pedir autorización para los paquetes nuevos de la entrega actual antes de ejecutar instalaciones o generadores que los añadan. La selección de tecnologías es independiente del permiso de instalación.
 - Registrar la configuración y el resultado de las comprobaciones de compatibilidad. Evitar instalar por adelantado herramientas de entregas futuras.
 
+## Flujo acordado para las entregas
+
+Acordar la especificación y pasar directamente a la implementación, sin maqueta previa. Revisar en el navegador en escritorio y celular, ajustar con Roque y registrar su aprobación visual antes de avanzar a la siguiente sección.
+
 ## Durante el trabajo
 
 - Responder en español, directo y sin relleno. Código, identificadores y commits en inglés. Comentarios, documentación e interfaz en español.

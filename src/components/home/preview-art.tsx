@@ -1,13 +1,6 @@
 import type { HomeContent } from "../../content/home";
 
 const drawings = {
-  nosotros: (
-    <g transform="rotate(-8 75 55)">
-      <path fill="#ffaaa2" d="M76 92C61 85 22 58 31 32Q43 7 73 31Q99 5 116 29C134 55 89 85 76 92Z"/>
-      <path fill="white" d="M74 73C63 64 48 54 56 44Q63 37 74 47Q86 36 94 45Q102 58 74 73Z"/>
-      <path fill="none" stroke="#fff4df" strokeWidth="5" d="M42 40Q42 31 51 30"/>
-    </g>
-  ),
   salas: (
     <g transform="rotate(4 75 55)">
       <rect x="32" y="53" width="41" height="38" rx="6" fill="#79d6d5"/>

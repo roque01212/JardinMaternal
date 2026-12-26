@@ -14,17 +14,23 @@ function useNavigation(destinations: Destination[]) {
 
   useEffect(() => {
     const titles = destinations.slice(1).map(({ id }) => document.getElementById(id)!);
-    const visible = new Set<string>();
-    let atTop = window.scrollY <= 1;
+    const [about, ...previews] = titles;
 
     function sync() {
       const selected = location.hash.slice(1);
-      // En escritorio los tres títulos entran juntos en la vista.
-      if (visible.has(selected) && (!atTop || document.documentElement.scrollHeight <= innerHeight)) {
-        setActive(selected);
+      const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+      const visible = previews.filter((title) => {
+        const { top, bottom } = title.getBoundingClientRect();
+        return top >= 76 && bottom <= innerHeight;
+      });
+
+      // Al final de la página dos destinos pueden compartir la misma posición.
+      if (window.scrollY <= 1 && !atEnd) setActive("inicio");
+      else if (visible.length && (atEnd || visible[0].getBoundingClientRect().top < innerHeight * 0.6)) {
+        setActive((visible.find(({ id }) => id === selected) ?? visible[0]).id);
       } else {
-        const first = titles.find((title) => visible.has(title.id));
-        setActive(atTop ? "inicio" : first?.id ?? "inicio");
+        setActive(about.getBoundingClientRect().top <= Math.max(120, innerHeight * 0.5)
+          ? "nosotros" : "inicio");
       }
     }
 
@@ -35,21 +41,10 @@ function useNavigation(destinations: Destination[]) {
 
     function onScroll() {
       setCompact(window.scrollY > 20);
-      const nextTop = window.scrollY <= 1;
-      if (atTop !== nextTop) {
-        atTop = nextTop;
-        sync();
-      }
+      sync();
     }
 
-    const observer = new IntersectionObserver((entries) => {
-      for (const entry of entries) {
-        if (entry.intersectionRatio >= 0.99) visible.add(entry.target.id);
-        else visible.delete(entry.target.id);
-      }
-      sync();
-    }, { rootMargin: "-76px 0px 0px", threshold: 0.99 });
-    titles.forEach((title) => observer.observe(title));
+    window.addEventListener("resize", sync);
     const sky = document.querySelector("#inicio .sky-scene");
     const skyObserver = new IntersectionObserver(([entry]) => {
       setPastSky(!entry.isIntersecting);
@@ -60,7 +55,7 @@ function useNavigation(destinations: Destination[]) {
     onScroll();
     followHash();
     return () => {
-      observer.disconnect();
+      window.removeEventListener("resize", sync);
       skyObserver.disconnect();
       window.removeEventListener("hashchange", followHash);
       window.removeEventListener("scroll", onScroll);
