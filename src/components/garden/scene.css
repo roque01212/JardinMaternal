@@ -1,0 +1,124 @@
+.sky-scene {
+  isolation: isolate;
+  position: relative;
+  overflow: clip;
+  background:
+    radial-gradient(ellipse at 48% 49%, #f4fcff 0%, transparent 61%),
+    radial-gradient(ellipse at 12% 70%, #e4faff, transparent 40%),
+    linear-gradient(155deg, #a7dffa, #c3edff 55%, #9bdcff);
+}
+
+.sky-scene::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url("./art/paper.svg");
+  mix-blend-mode: multiply;
+  opacity: .15;
+}
+
+.scene {
+  display: grid;
+  position: relative;
+  grid-template-columns: 30% 40% 30%;
+  align-items: center;
+  padding-block: clamp(4rem, 6vw, 6rem) 1rem;
+}
+
+.scene .angel-flight { position: relative; rotate: 6deg; }
+.scene .cloud-frame { rotate: 6deg; }
+.star { position: absolute; width: clamp(20px, 3vw, 48px); }
+.first { left: 2%; top: 20%; rotate: -14deg; }
+.second { left: 29%; bottom: 8%; rotate: 16deg; width: 2.3%; }
+.third { right: 28%; top: 12%; rotate: 12deg; }
+.fourth { right: 1%; bottom: 7%; rotate: -12deg; width: 2.3%; }
+.introduction { text-align: center; position: relative; }
+.garden-title span {
+  display: block;
+  font-size: clamp(1.35rem, 2.7vw, 2.25rem);
+  font-weight: 500;
+  letter-spacing: 0;
+  margin-bottom: .4em;
+}
+
+.introduction > svg { width: 52%; margin: .6rem auto var(--gap); }
+.introduction > p {
+  font-size: clamp(1.125rem, 2.1vw, 1.8rem);
+  font-weight: 700;
+  line-height: 1.24;
+  text-wrap: balance;
+  margin: auto;
+  max-width: 24ch;
+}
+
+.vacancy { margin-top: var(--gap); }
+@keyframes angel-float {
+  0%, 100% { transform: translateY(4px) rotate(-2deg); }
+  50% { transform: translateY(-6px) rotate(2deg); }
+}
+
+@keyframes twinkle {
+  0%, 100% { transform: scale(.95) rotate(-6deg); opacity: .78; }
+  50% { transform: scale(1.08) rotate(6deg); opacity: 1; }
+}
+
+@keyframes golden-glow {
+  0%, 100% { opacity: .08; transform: scale(.85); }
+  50% { opacity: .7; transform: scale(1.15); }
+}
+
+@keyframes cloud-drift {
+  0%, 100% { transform: translateX(-4%) scaleX(1.1); }
+  50% { transform: translateX(4%) scaleX(1.1); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .scene .angel-flight {
+    animation: angel-float 5s ease-in-out infinite;
+  }
+
+  /* La estrella está pintada en el WebP. El halo viaja con la mano. */
+  .scene .angel-flight::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+    top: 2%;
+    right: -3%;
+    width: 22%;
+    aspect-ratio: 1;
+    background: radial-gradient(circle, #fffbd1 0%, #ffda65aa 25%, transparent 70%);
+    animation: golden-glow 3.8s ease-in-out infinite;
+  }
+
+  .scene .star {
+    animation: twinkle 4.2s ease-in-out infinite;
+  }
+  .scene .second { animation-duration: 5.6s; animation-delay: -2s; }
+  .scene .third { animation-duration: 3.6s; animation-delay: -1.6s; }
+  .scene .fourth { animation-duration: 4.9s; animation-delay: -3s; }
+
+  /* El ancho extra cubre los extremos durante todo el recorrido. */
+  .sky-scene .cloud-divider path {
+    transform-origin: center;
+    animation: cloud-drift 22s ease-in-out infinite;
+  }
+  .sky-scene .cloud-divider path:last-child {
+    animation-direction: reverse;
+    animation-duration: 29s;
+    animation-delay: -14.5s;
+  }
+}
+
+@media (max-width: 719px) {
+  .scene { grid-template-columns: 1fr; justify-items: center; padding-block: 1.25rem 0; }
+  .scene .angel-flight { width: clamp(94px, 32vw, 144px); margin-bottom: .85rem; }
+  .garden-title { font-size: clamp(2.5rem, 11vw, 3.5rem); max-width: 11ch; margin: auto; }
+  .introduction > svg { max-width: 160px; margin-block: .5rem .7rem; }
+  .scene .cloud-frame { width: min(66vw, 260px); padding: 7px; margin-top: 2.25rem; }
+  .star { width: 25px; }
+  .first { left: 13%; top: 12%; }
+  .second { bottom: 23%; left: 3%; }
+  .third { top: 7%; right: 14%; }
+  .fourth { bottom: 8%; right: 4%; }
+}

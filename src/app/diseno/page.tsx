@@ -1,8 +1,9 @@
 import { notFound } from "next/navigation";
 import { ArrowUp, BookOpen, Heart, MessageCircle, Music, Sun } from "lucide-react";
 import { Button, ButtonLink, Container, SectionHeading } from "../../components/garden/controls";
-import { AngelIllustration, CloudDivider, CloudFrame, StarDecoration } from "../../components/garden/illustrations";
-import fishing from "../../components/garden/art/fishing.webp";
+import { StarDecoration } from "../../components/garden/illustrations";
+import { GardenScene } from "../../components/garden/scene";
+import { getHomeContent } from "../../content/home";
 import { MotionExample, VacancyExample } from "./examples";
 import "../../components/garden/theme.css";
 import "./preview.css";
@@ -24,7 +25,7 @@ export default function DesignPreview() {
 
   return (
     <main className="garden preview" id="inicio">
-      <div className="sky-scene">
+      <GardenScene content={getHomeContent()} action={<VacancyExample />}>
         <Container>
           <header className="guide-bar">
             <span><StarDecoration /> Guía de estilos</span>
@@ -35,25 +36,8 @@ export default function DesignPreview() {
               <a href="#movimiento">Movimiento</a>
             </nav>
           </header>
-          <div className="scene">
-            <div className="angel-flight"><AngelIllustration /></div>
-            <div className="introduction">
-              <h1 className="garden-title"><span>Jardín Maternal</span>{" "}Ángel de la Guarda</h1>
-              <svg viewBox="0 0 260 22" aria-hidden="true">
-                <path fill="var(--sun)" d="M3 17Q85-11 251 11Q266 16 253 18Q103 6 6 22Q-2 22 3 17"/>
-              </svg>
-              <p>Crecer, jugar y descubrir juntos cada día.</p>
-              <VacancyExample />
-            </div>
-            <CloudFrame src={fishing} alt="Juego de pesca con peces de papel de colores y una caña de madera" />
-            <StarDecoration className="star first" />
-            <StarDecoration className="star second" />
-            <StarDecoration className="star third" />
-            <StarDecoration className="star fourth" />
-          </div>
         </Container>
-        <CloudDivider />
-      </div>
+      </GardenScene>
       <Container className="samples">
         <section id="colores">
           <SectionHeading>Paleta de colores</SectionHeading>

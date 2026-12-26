@@ -2,7 +2,7 @@
 
 Sitio institucional y panel de administración para que la directora pueda actualizar la información del jardín sin editar código.
 
-La [entrega 001](specs/001-project-setup/spec.md) contiene la base local de Next.js. La página inicial solo muestra el nombre del jardín. Funciona sin claves, fotos ni servicios externos.
+La [entrega 001](specs/001-project-setup/spec.md) contiene la base local de Next.js. La [entrega 003](specs/003-navigation-hero/spec.md) incorpora la portada, el menú y adelantos de ejemplo. La consulta de vacantes permite editar y copiar un mensaje sin enviarlo. Funciona sin claves, fotos ni servicios externos.
 
 ## Ejecutar desde una copia limpia
 
@@ -30,7 +30,7 @@ Los tres primeros comandos generan y comprueban tipos, analizan el código y com
 
 ## Revisar el sistema de diseño
 
-Con `npm run dev`, abrir [la guía de estilos](http://127.0.0.1:3000/diseno). La consulta de vacantes solo muestra un aviso local. Con `npm start`, la ruta devuelve 404. La [entrega 002](specs/002-design-system/spec.md) espera revisión visual de Roque antes de pasar a **003, navegación y portada**.
+Con `npm run dev`, abrir [la guía de estilos](http://127.0.0.1:3000/diseno). En la guía, el botón de vacantes conserva el aviso de ejemplo de 002. Con `npm start`, la ruta devuelve 404. Roque aprobó visualmente [001](specs/001-project-setup/verification.md) y [002](specs/002-design-system/verification.md) el 26 de diciembre de 2026.
 
 ## Retomar el trabajo
 
