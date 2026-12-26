@@ -35,6 +35,6 @@ Reservar el amarillo y el turquesa claro para acentos. Usar `Button` para accion
 
 En la escena de prueba el ángel flota 10 px en ciclos de 5 s con una inclinación de ±2°. La estrella junto a su mano tiene un resplandor suave y las otras cuatro titilan a ritmos distintos. Las dos capas inferiores de nubes se desplazan lateralmente en ciclos de 22 y 29 s. El texto y el marco del juego de pesca quedan fijos.
 
-El interruptor «Nubes» permite comparar el resultado con y sin desplazamiento. La pausa detiene la escena completa y conserva la elección de nubes al reanudar. Los ajustes duran hasta recargar. Con movimiento reducido la escena queda quieta y se ocultan sus controles.
+La escena se anima automáticamente en bucle, sin controles de pausa ni de activación de las nubes. Si el dispositivo solicita movimiento reducido, la escena queda quieta.
 
 En escritorio y celular comprobar la legibilidad, el contraste, el foco de teclado y el recorte de fotos. Priorizar el nombre del jardín y «Consultar vacantes». Respetar la preferencia de movimiento reducido.

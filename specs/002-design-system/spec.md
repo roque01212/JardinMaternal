@@ -9,7 +9,7 @@ Como responsable del sitio quiero revisar una muestra de la identidad del jardí
 ## Alcance
 
 - Propuesta B, Mundo de fantasía. Muestra en `/diseno` solo en desarrollo, con tipografía, paleta, botones, iconos, movimiento, angelito y pesca ilustrada.
-- Ampliación de AC6. Probar flotación y titileo continuos con dos capas de nubes lentas. Permitir pausar el conjunto y comparar la escena con las nubes quietas.
+- Ampliación de AC6. Mantener la flotación, el titileo y las dos capas de nubes en movimiento continuo, sin controles manuales de la escena.
 - Se conserva la raíz de 001. Quedan fuera navegación, portada definitiva, contacto real, fotos privadas y publicación.
 - La dirección B está elegida. Revisar con Roque la raíz de 001 y la muestra antes de avanzar a 003.
 
@@ -45,7 +45,7 @@ Confirmar pares React y React DOM, revisar el árbol de npm y repetir instalaci�
 | AC3 | Abrir la ruta en desarrollo y producción | Escena B original en desarrollo, 404 en producción y raíz intacta. |
 | AC4 | Revisar a 320, 390, 768 y 1440 px | Sin desborde ni superposición de contenido. |
 | AC5 | Recorrer con teclado y medir controles | Foco visible, contraste de texto normal ≥4,5 a 1 y acciones ≥44 px. |
-| AC6 | Observar la escena, alternar las nubes, pausar y reanudar con teclado y activar movimiento reducido | Ángel y estrellas se mueven con suavidad. Las nubes se pueden detener por separado. La pausa conserva la posición y la preferencia reducida evita la animación. Texto y pesca permanecen fijos. |
+| AC6 | Abrir la muestra y cambiar la preferencia de movimiento reducido del dispositivo | Ángel, estrellas y nubes se animan en bucle automáticamente, sin botones de pausa o activación. Con movimiento reducido la escena queda quieta. Texto y pesca permanecen fijos. |
 | AC7 | Ejecutar pruebas en copia limpia | Instalación, tipos, lint y compilación correctos. |
 | AC8 | Presentar la muestra a Roque | Registrar su respuesta antes de iniciar 003. |
 

@@ -1,40 +1,9 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowRight, Pause, Play, RotateCcw } from "lucide-react";
+import { ArrowRight, RotateCcw } from "lucide-react";
 import { Button } from "../../components/garden/controls";
 import { AngelFlight } from "../../components/garden/flight";
-
-export function SceneControls() {
-  const [paused, setPaused] = useState(false);
-  const [clouds, setClouds] = useState(true);
-  const action = paused ? "Reanudar animaciones" : "Pausar animaciones";
-  const Icon = paused ? Play : Pause;
-
-  return (
-    <div className="scene-controls" role="group" aria-label="Movimiento de la escena">
-      <button
-        type="button"
-        role="switch"
-        aria-checked={clouds}
-        aria-label="Nubes en movimiento"
-        onClick={() => setClouds(!clouds)}
-      >
-        Nubes <span className="cloud-switch" aria-hidden="true" />
-      </button>
-      <button
-        type="button"
-        className="scene-pause"
-        aria-label={action}
-        title={action}
-        data-paused={paused}
-        onClick={() => setPaused(!paused)}
-      >
-        <Icon size={17} fill="currentColor" aria-hidden="true" />
-      </button>
-    </div>
-  );
-}
 
 export function VacancyExample() {
   const [active, setActive] = useState(false);

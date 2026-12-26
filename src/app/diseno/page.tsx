@@ -3,7 +3,7 @@ import { ArrowUp, BookOpen, Heart, MessageCircle, Music, Sun } from "lucide-reac
 import { Button, ButtonLink, Container, SectionHeading } from "../../components/garden/controls";
 import { AngelIllustration, CloudDivider, CloudFrame, StarDecoration } from "../../components/garden/illustrations";
 import fishing from "../../components/garden/art/fishing.webp";
-import { MotionExample, SceneControls, VacancyExample } from "./examples";
+import { MotionExample, VacancyExample } from "./examples";
 import "../../components/garden/theme.css";
 import "./preview.css";
 
@@ -34,7 +34,6 @@ export default function DesignPreview() {
               <a href="#botones">Botones</a>
               <a href="#movimiento">Movimiento</a>
             </nav>
-            <SceneControls />
           </header>
           <div className="scene">
             <div className="angel-flight"><AngelIllustration /></div>
