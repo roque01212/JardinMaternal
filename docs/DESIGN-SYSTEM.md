@@ -27,7 +27,7 @@ Las maquetas son imágenes conceptuales de 1536 × 1024 px. Se recrearon element
 
 ## Dirección elegida para 002
 
-Roque eligió B con el angelito protagonista, cielo celeste, estrellas y nubes. La [muestra de desarrollo](http://127.0.0.1:3000/diseno) usa dos ilustraciones originales generadas para 002, con un juego de pesca en papel dentro de un marco de nube. La revisión visual de la implementación sigue pendiente.
+Roque eligió B con el angelito protagonista, cielo celeste, estrellas y nubes. La [muestra de desarrollo](http://127.0.0.1:3000/diseno) usa dos ilustraciones originales generadas para 002, con un juego de pesca en papel dentro de un marco de nube. Roque aprobó visualmente la muestra el 26 de diciembre de 2026.
 
 Usar los componentes de `src/components/garden`, importar `theme.css` y aplicar la clase `garden` al contenedor raíz. Las variables se limitan a ese ámbito. El ancho máximo es de 1280 px. Los títulos usan Fredoka de 40 a 80 px en peso 700, las secciones de 32 a 52 px en 600 y los subtítulos de 24 a 32 px en 500. Nunito Sans cubre lectura de 16 a 20 px en 400 y acciones de 16 a 18 px en 800.
 

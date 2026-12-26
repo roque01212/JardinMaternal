@@ -1,6 +1,6 @@
 # 002 · Tipografías y muestra local
 
-**Decisión técnica adoptada para 002.** La revisión visual de Roque está pendiente.
+**Decisión técnica adoptada para 002.** Roque aprobó visualmente la muestra el 26 de diciembre de 2026.
 
 ## Contexto
 

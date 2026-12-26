@@ -1,6 +1,6 @@
 # 002 · Sistema de diseño
 
-**Estado** — Implementación verificada el 24 de diciembre de 2026. Pendiente de revisión visual de Roque.
+**Estado** — Implementación verificada el 24 de diciembre de 2026. Roque aprobó la revisión visual el 26 de diciembre de 2026.
 
 ## Objetivo
 
@@ -11,7 +11,7 @@ Como responsable del sitio quiero revisar una muestra de la identidad del jardí
 - Propuesta B, Mundo de fantasía. Muestra en `/diseno` solo en desarrollo, con tipografía, paleta, botones, iconos, movimiento, angelito y pesca ilustrada.
 - Ampliación de AC6. Mantener la flotación, el titileo y las dos capas de nubes en movimiento continuo, sin controles manuales de la escena.
 - Se conserva la raíz de 001. Quedan fuera navegación, portada definitiva, contacto real, fotos privadas y publicación.
-- La dirección B está elegida. Revisar con Roque la raíz de 001 y la muestra antes de avanzar a 003.
+- La dirección B está elegida. Roque aprobó la raíz de 001 y la muestra de 002.
 
 ## Tecnologías y dependencias
 

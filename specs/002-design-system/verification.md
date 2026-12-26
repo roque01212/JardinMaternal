@@ -11,7 +11,7 @@
 | AC5 | Inspeccionar el foco y medir áreas y contrastes | Controles visibles de al menos 44 × 44 px y contorno de 3 px. Sobre blanco, azul Francia 8,14 a 1, azul profundo 12,19 a 1 y turquesa oscuro 5,62 a 1. El botón deshabilitado alcanza 5,74 a 1. |
 | AC6 | Abrir la guía y cambiar la preferencia de movimiento del dispositivo | Ocho ciclos automáticos e infinitos sin controles en la cabecera. Al activar movimiento reducido se detienen todos y al desactivarlo se reanudan automáticamente. |
 | AC7 | Ejecutar `npm ci`, `npm run typecheck`, `npm run lint` y `npm run build` en copia limpia | Código 0 en todos. Bloqueo sin cambios y árbol limpio tras comprobar el servidor de producción. |
-| AC8 | Revisión de la raíz y de la muestra por Roque | Pendiente. |
+| AC8 | Revisión de la raíz y de la muestra por Roque | Aprobadas el 26 de diciembre de 2026. |
 
 ## Compatibilidad
 
@@ -25,4 +25,4 @@ En Chrome a 320, 390, 768 y 1440 px se verificó que los ocho ciclos avanzan ent
 
 ## Revisión y cierre
 
-Roque eligió conservar las nubes en movimiento y retirar los controles de la escena. La revisión visual general de 001 y 002 sigue pendiente.
+Roque eligió conservar las nubes en movimiento y retirar los controles de la escena. Roque aprobó visualmente 001 y 002 el 26 de diciembre de 2026.

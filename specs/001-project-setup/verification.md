@@ -38,4 +38,4 @@ El primer arranque de Next.js 16.5.3 añadió dos bloques de instrucciones a `AG
 
 ## Cierre
 
-Los cinco criterios quedaron verificados. Falta la revisión visual de Roque antes de avanzar a 002.
+Los cinco criterios quedaron verificados. Roque aprobó visualmente la página inicial el 26 de diciembre de 2026.

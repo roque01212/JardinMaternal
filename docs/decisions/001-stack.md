@@ -8,10 +8,10 @@ Se necesitan una web institucional, álbumes y un panel para dos cuentas. Existe
 
 ## Alternativas
 
-| Opción | Ventaja para el jardín | Coste o límite |
-| --- | --- | --- |
-| Next.js con React y Supabase | Permite diseñar una experiencia de edición específica y ampliar permisos por sala. | Hay que construir y mantener el panel y probar sus permisos. |
-| Astro y Sanity | Permite empezar con un editor configurable para información pública. | Un portal de familias requeriría resolver aparte el acceso privado a fotos. |
+| Opción                       | Ventaja para el jardín                                                             | Coste o límite                                                              |
+| ---------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
+| Next.js con React y Supabase | Permite diseñar una experiencia de edición específica y ampliar permisos por sala. | Hay que construir y mantener el panel y probar sus permisos.                |
+| Astro y Sanity               | Permite empezar con un editor configurable para información pública.               | Un portal de familias requeriría resolver aparte el acceso privado a fotos. |
 
 ## Decisión y motivos
 
