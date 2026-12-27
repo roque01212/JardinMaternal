@@ -90,3 +90,7 @@ export function getPublicAlbum(slug: string, source = examples) {
   if (!album || !photos?.length) return;
   return { title: album.title, date: album.date, description: album.description, photos };
 }
+
+export function getPublicPhoto(id: string) {
+  return examples.flatMap(album => album.photos).find(photo => photo.id === id && isVisible(photo));
+}

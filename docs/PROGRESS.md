@@ -10,7 +10,9 @@
 
 **Entrega anterior aprobada — [005, Salas](../specs/005-rooms/spec.md), 26 de diciembre de 2026.** Roque pidió salas de 1 a 4 años con imágenes representativas y descripciones alternadas. Implementada y [verificada](../specs/005-rooms/verification.md) en cinco anchos. Roque aprobó el diseño sin ajustes.
 
-**Última entrega con aprobación visual — [006, Galería pública y visor](../specs/006-public-gallery/spec.md), 27 de diciembre de 2026.** Roque aprobó por ahora el diseño de la galería local con seis álbumes y 18 imágenes generadas. Ver [pruebas y pendientes](../specs/006-public-gallery/verification.md).
+**Entrega anterior aprobada — [006, Galería pública y visor](../specs/006-public-gallery/spec.md), 27 de diciembre de 2026.** Roque aprobó por ahora el diseño de la galería local con seis álbumes y 18 imágenes generadas. Ver [pruebas y pendientes](../specs/006-public-gallery/verification.md).
+
+**Última entrega con aprobación visual — [007, Novedades](../specs/007-news/spec.md), 27 de diciembre de 2026.** Implementada en [la página independiente](http://127.0.0.1:3000/novedades) con cuatro notas ficticias. Inicio solo incorpora el enlace en el menú. [Pruebas y aprobación de Roque](../specs/007-news/verification.md).
 
 ## Decisiones abiertas
 
@@ -21,6 +23,6 @@
 
 ## Para retomar en otra sesión
 
-> Leé AGENTS.md, docs/PROGRESS.md, docs/ROADMAP.md y docs/ARCHITECTURE.md. Revisá Git. Retomá la [verificación de 006](../specs/006-public-gallery/verification.md) con lector de pantalla. Después acordá el alcance de 007, Novedades, con Roque.
+> Leé AGENTS.md, docs/PROGRESS.md, docs/ROADMAP.md y docs/ARCHITECTURE.md. Revisá Git. Acordá con Roque el alcance de 008, inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página. Sigue pendiente la [escucha de 006](../specs/006-public-gallery/verification.md) con lector de pantalla.
 
 Actualizar esta página al cerrar cada entrega con el resultado, las verificaciones, las decisiones abiertas y la siguiente acción. Mantener la [hoja de ruta](ROADMAP.md) sincronizada.

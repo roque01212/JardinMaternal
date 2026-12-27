@@ -26,7 +26,7 @@ Objetivo. Validar la experiencia de las familias con contenido de ejemplo reempl
 | [004](../specs/004-about-education/spec.md) | Nosotros y propuesta educativa | Reutilizar estilos y componentes de 002 | [Completada](../specs/004-about-education/verification.md) |
 | [005](../specs/005-rooms/spec.md) | Salas | Reutilizar componentes React, estilos y Motion de 002 y la consulta de 003 | [Completada](../specs/005-rooms/verification.md) |
 | [006](../specs/006-public-gallery/spec.md) | Galería pública y visor | Reutilizar Next.js, React, Lucide React y Motion con fotos de ejemplo | [Diseño aprobado por ahora, pendiente prueba con lector de pantalla](../specs/006-public-gallery/verification.md) |
-| 007 | Novedades | Reutilizar rutas de Next.js y componentes de React | Pendiente |
+| [007](../specs/007-news/spec.md) | Novedades en página independiente | Next.js, React y componentes de 002 y 003 | [Completada](../specs/007-news/verification.md) |
 | 008 | Inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página | Usar el sistema de diseño y enlaces de contacto | Pendiente |
 
 Cierre. Recorrido completo desde la portada hasta una consulta, revisión de cada sección en ambos tamaños, navegación por teclado y estados sin contenido comprobados.

@@ -1,21 +1,40 @@
 "use client";
 
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useAnimate } from "motion/react";
 import { Container } from "../garden/controls";
+import { AngelIllustration } from "../garden/illustrations";
+
+function GardenLogo({ category, name, href }: { category: string; name: string; href: string }) {
+  return (
+    <a className="garden-logo" href={href} aria-label={`${category} ${name}, inicio`}>
+      <AngelIllustration />
+      <svg viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <path id="upper" d="M10 50a40 40 0 0 1 80 0" />
+          <path id="lower" d="M3 50a47 47 0 0 0 94 0" />
+        </defs>
+        <text textAnchor="middle"><textPath href="#upper" startOffset="50%">{category}</textPath></text>
+        <text textAnchor="middle"><textPath href="#lower" startOffset="50%">{name}</textPath></text>
+      </svg>
+    </a>
+  );
+}
 
 type Destination = { id: string; title: string };
 
-function useNavigation(destinations: Destination[]) {
+function useNavigation(destinations: Destination[], news: boolean) {
   const [active, setActive] = useState("inicio");
   const [compact, setCompact] = useState(false);
   const [pastSky, setPastSky] = useState(false);
 
   useEffect(() => {
-    const titles = destinations.slice(1).map(({ id }) => document.getElementById(id)!);
+    const titles = news ? [] : destinations.slice(1).map(({ id }) => document.getElementById(id)!);
 
     function sync() {
+      if (news) return;
       const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
       const threshold = Math.max(120, innerHeight * 0.35);
       const current = atEnd ? titles.at(-1)
@@ -49,13 +68,22 @@ function useNavigation(destinations: Destination[]) {
       window.removeEventListener("hashchange", followHash);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [destinations]);
+  }, [destinations, news]);
 
   return { active, compact, pastSky };
 }
 
-export function SiteHeader({ destinations, logo }: { destinations: Destination[]; logo: ReactNode }) {
-  const { active, compact, pastSky } = useNavigation(destinations);
+type HeaderProps = { category: string; name: string; about: string; news?: boolean };
+
+export function SiteHeader({ category, name, about, news = false }: HeaderProps) {
+  const destinations = useMemo(() => [
+    { id: "inicio", title: "Inicio" },
+    { id: "nosotros", title: about },
+    { id: "salas", title: "Salas" },
+    { id: "galeria", title: "Galería" },
+  ], [about]);
+  const { active, compact, pastSky } = useNavigation(destinations, news);
+  const prefix = news ? "/" : "";
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const [navigation, animate] = useAnimate<HTMLElement>();
@@ -90,7 +118,7 @@ export function SiteHeader({ destinations, logo }: { destinations: Destination[]
 
   return (
     <header className={compact ? "site-header compact" : "site-header"}
-      data-past-sky={pastSky}
+      data-past-sky={pastSky || (news && compact)}
       onKeyDown={(event) => {
         if (open && event.key === "Escape") {
           setOpen(false);
@@ -98,7 +126,7 @@ export function SiteHeader({ destinations, logo }: { destinations: Destination[]
         }
       }}>
       <Container className="header-row">
-        {logo}
+        <GardenLogo category={category} name={name} href={`${prefix}#inicio`} />
         <button className="menu-toggle" type="button" ref={toggle} aria-expanded={open}
           aria-label={open ? "Cerrar menú" : "Abrir menú"} aria-controls="site-nav"
           onClick={() => setOpen(!open)}>
@@ -106,9 +134,11 @@ export function SiteHeader({ destinations, logo }: { destinations: Destination[]
         </button>
         <nav aria-label="Principal" id="site-nav" className={open ? "expanded" : ""} ref={navigation}>
           {destinations.map(({ id, title }) => (
-            <a key={id} href={`#${id}`} aria-current={active === id ? "location" : undefined}
+            <a key={id} href={`${prefix}#${id}`} aria-current={!news && active === id ? "location" : undefined}
               onClick={() => setOpen(false)}>{title}</a>
           ))}
+          <Link href="/novedades" aria-current={news ? "page" : undefined}
+            onClick={() => setOpen(false)}>Novedades</Link>
         </nav>
       </Container>
     </header>
