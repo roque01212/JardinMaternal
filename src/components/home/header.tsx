@@ -14,24 +14,13 @@ function useNavigation(destinations: Destination[]) {
 
   useEffect(() => {
     const titles = destinations.slice(1).map(({ id }) => document.getElementById(id)!);
-    const [about, ...previews] = titles;
 
     function sync() {
-      const selected = location.hash.slice(1);
       const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
-      const visible = previews.filter((title) => {
-        const { top, bottom } = title.getBoundingClientRect();
-        return top >= 76 && bottom <= innerHeight;
-      });
-
-      // Al final de la página dos destinos pueden compartir la misma posición.
-      if (window.scrollY <= 1 && !atEnd) setActive("inicio");
-      else if (visible.length && (atEnd || visible[0].getBoundingClientRect().top < innerHeight * 0.6)) {
-        setActive((visible.find(({ id }) => id === selected) ?? visible[0]).id);
-      } else {
-        setActive(about.getBoundingClientRect().top <= Math.max(120, innerHeight * 0.5)
-          ? "nosotros" : "inicio");
-      }
+      const threshold = Math.max(120, innerHeight * 0.35);
+      const current = atEnd ? titles.at(-1)
+        : titles.findLast((title) => title.getBoundingClientRect().top <= threshold);
+      setActive(current?.id ?? "inicio");
     }
 
     function followHash() {

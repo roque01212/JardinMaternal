@@ -1,15 +1,6 @@
 import type { HomeContent } from "../../content/home";
 
 const drawings = {
-  salas: (
-    <g transform="rotate(4 75 55)">
-      <rect x="32" y="53" width="41" height="38" rx="6" fill="#79d6d5"/>
-      <rect x="75" y="55" width="41" height="38" rx="6" fill="var(--sun)"/>
-      <path fill="#ffaaa2" d="M48 49Q44 48 47 44L70 14Q74 9 79 14L104 44Q108 49 102 49Z"/>
-      <circle cx="53" cy="72" r="9" fill="#fff"/>
-      <path stroke="#fff" d="M88 68L103 68M88 78L103 78"/>
-    </g>
-  ),
   galeria: (
     <g transform="rotate(-8 75 55)">
       <rect x="34" y="23" width="86" height="68" rx="6" fill="var(--sun)" transform="rotate(21 77 57)"/>

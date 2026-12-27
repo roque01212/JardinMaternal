@@ -24,7 +24,7 @@ Objetivo. Validar la experiencia de las familias con contenido de ejemplo reempl
 | --- | --- | --- | --- |
 | [003](../specs/003-navigation-hero/spec.md) | Navegación y portada | Usar componentes, iconos y animaciones de 002 | [Completada](../specs/003-navigation-hero/verification.md) |
 | [004](../specs/004-about-education/spec.md) | Nosotros y propuesta educativa | Reutilizar estilos y componentes de 002 | [Completada](../specs/004-about-education/verification.md) |
-| 005 | Salas | Reutilizar componentes React y estilos de 002 | Pendiente |
+| [005](../specs/005-rooms/spec.md) | Salas | Reutilizar componentes React, estilos y Motion de 002 y la consulta de 003 | [Completada](../specs/005-rooms/verification.md) |
 | 006 | Galería pública y visor | Usar React, Lucide React y Motion con fotos de ejemplo | Pendiente |
 | 007 | Novedades | Reutilizar rutas de Next.js y componentes de React | Pendiente |
 | 008 | Inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página | Usar el sistema de diseño y enlaces de contacto | Pendiente |
@@ -40,7 +40,7 @@ Objetivo. Dar autonomía de edición a la directora y control de los ajustes al 
 | 009 | Inicio de sesión, dos cuentas y permisos | Incorporar Supabase Auth y Supabase Database (PostgreSQL) | Pendiente |
 | 010 | Panel de administración | Incorporar componentes de shadcn/ui y reutilizar Lucide React | Pendiente |
 | 011 | Edición de contenido institucional | Reutilizar Supabase Database para los textos y las salas | Pendiente |
-| 012 | Carga múltiple, optimización y gestión de fotos | Incorporar Supabase Storage y vincular archivos con Database | Pendiente |
+| 012 | Carga múltiple, optimización y gestión de fotos | Incorporar Supabase Storage y vincular archivos con Database para reemplazar las imágenes de ejemplo de las salas | Pendiente |
 | 013 | Álbumes, orden, portada y publicación | Integrar Storage, Database y Auth en el panel | Pendiente |
 | 014 | Administración de novedades | Reutilizar el editor, Database y Storage | Pendiente |
 | 015 | Estado de inscripciones y datos de contacto | Reutilizar el panel, Auth y Database | Pendiente |

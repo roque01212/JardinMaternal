@@ -1,3 +1,4 @@
+import { Rooms } from "../components/home/rooms";
 import { About } from "../components/home/about";
 import { getHomeContent, type HomeContent } from "../content/home";
 import { Container } from "../components/garden/controls";
@@ -48,6 +49,7 @@ export default function Home() {
   const content = getHomeContent();
   const destinations = [{ id: "inicio", title: "Inicio" },
     { id: "nosotros", title: content.about.title },
+    { id: "salas", title: "Salas" },
     ...content.previews.map(({ id, title }) => ({ id, title }))];
 
   return (
@@ -58,6 +60,7 @@ export default function Home() {
         <main id="inicio" tabIndex={-1}>
           <GardenScene content={content} action={<VacancyButton />} />
           <About about={content.about} />
+          <Rooms rooms={content.rooms} />
           <SectionPreviews previews={content.previews} />
         </main>
       </VacancyDialog>

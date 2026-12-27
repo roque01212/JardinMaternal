@@ -7,6 +7,11 @@ import family from "../components/home/art/family.webp";
 import rest from "../components/home/art/rest.webp";
 import room from "../components/home/art/room.webp";
 
+import movement from "../components/home/art/room-1.webp";
+import kitchen from "../components/home/art/room-2.webp";
+import painting from "../components/home/art/room-3.webp";
+import blocks from "../components/home/art/room-4.webp";
+
 type AboutContent = {
   title: string;
   paragraphs: string[];
@@ -40,8 +45,41 @@ const about: AboutContent = {
   ],
 };
 
+type Room = {
+  id: string;
+  title: string;
+  description?: string;
+  image?: { src: StaticImageData; alt: string };
+};
+
+const rooms: Room[] = [
+  {
+    id: "one",
+    title: "Sala de 1 año",
+    description: "Una pelota que rueda invita a ir detrás de ella. Entre rampas blandas y juegos con distintas texturas, acompañamos a cada chico a explorar el espacio a su ritmo.",
+    image: { src: movement, alt: "Rampa y escalones acolchados junto a pelotas de distintas texturas" },
+  },
+  {
+    id: "two",
+    title: "Sala de 2 años",
+    description: "¿Qué cocinamos hoy? Jugamos a preparar la comida, poner la mesa e invitar a los amigos. Al recrear escenas de todos los días, practicamos nuevas palabras y aprendemos a compartir.",
+    image: { src: kitchen, alt: "Cocinita de madera con utensilios y alimentos de juguete" },
+  },
+  {
+    id: "three",
+    title: "Sala de 3 años",
+    description: "Mezclamos témperas para descubrir nuevos colores. Cada chico elige qué pintar y después nos cuenta la historia de su dibujo.",
+    image: { src: painting, alt: "Arcoíris en un caballete junto a pinceles y témperas" },
+  },
+  {
+    id: "four",
+    title: "Sala de 4 años",
+    description: "Construimos una ciudad entre todos. Decidimos por dónde pasan las calles, probamos cómo sostener un puente y buscamos otras maneras de armarlo si se cae.",
+    image: { src: blocks, alt: "Ciudad con un puente construido con bloques de madera de colores" },
+  },
+];
+
 const previews = [
-  { id: "salas", title: "Salas", description: "Descubrí los espacios para jugar y aprender." },
   { id: "galeria", title: "Galería", description: "Explorá una muestra ilustrada de las actividades." },
 ] as const;
 
@@ -53,6 +91,7 @@ export function getHomeContent() {
     fishingAlt: "Juego de pesca con peces de papel de colores y una caña de madera",
     message: "Hola, quisiera consultar por la disponibilidad de vacantes en el Jardín Maternal Ángel de la Guarda. ¡Muchas gracias!",
     about,
+    rooms,
     previews,
   };
 }

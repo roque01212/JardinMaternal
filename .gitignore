@@ -31,6 +31,9 @@ uploads/
 !/src/components/home/art/rest.webp
 !/src/components/home/art/room.webp
 
+# Escenas generadas para 005, sin personas.
+!/src/components/home/art/room-[1-4].webp
+
 # Credenciales y configuración local. La plantilla solo admite valores ficticios.
 .env
 .env.*
