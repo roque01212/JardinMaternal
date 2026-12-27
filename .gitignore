@@ -34,6 +34,14 @@ uploads/
 # Escenas generadas para 005, sin personas.
 !/src/components/home/art/room-[1-4].webp
 
+# Escenas generadas para 006, sin personas.
+!/public/gallery/paint-[1-3].webp
+!/public/gallery/garden-[1-3].webp
+!/public/gallery/books-[1-3].webp
+!/public/gallery/blocks-[1-3].webp
+!/public/gallery/play-[1-3].webp
+!/public/gallery/music-[1-3].webp
+
 # Credenciales y configuración local. La plantilla solo admite valores ficticios.
 .env
 .env.*

@@ -79,10 +79,6 @@ const rooms: Room[] = [
   },
 ];
 
-const previews = [
-  { id: "galeria", title: "Galería", description: "Explorá una muestra ilustrada de las actividades." },
-] as const;
-
 export function getHomeContent() {
   return {
     category: "Jardín Maternal",
@@ -92,7 +88,6 @@ export function getHomeContent() {
     message: "Hola, quisiera consultar por la disponibilidad de vacantes en el Jardín Maternal Ángel de la Guarda. ¡Muchas gracias!",
     about,
     rooms,
-    previews,
   };
 }
 

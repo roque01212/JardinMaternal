@@ -8,15 +8,19 @@
 
 **Entrega anterior aprobada — [004, Nosotros y propuesta educativa](../specs/004-about-education/spec.md), 26 de diciembre de 2026.** Especificación aprobada para implementar. Roque eligió el enfoque emocional, institucional y pedagógico (D), fotografía con marco orgánico e ilustraciones (C) y seis pilares con ilustraciones 3D de estilo plastilina (B). Para los seis pilares eligió entrada suave y reacción al cursor o al toque (D). Eligió el fondo con transición del cielo a pequeñas colinas verdes (D). Cada pilar lleva una ilustración sobre una forma orgánica de color pastel y el texto debajo (C). Roque aprobó la versión actual sin pedir ajustes. Los textos y la imagen de ejemplo siguen sujetos a validación institucional. Implementada y probada en Chromium. Ver [resultados](../specs/004-about-education/verification.md).
 
-**Última entrega aprobada — [005, Salas](../specs/005-rooms/spec.md), 26 de diciembre de 2026.** Roque pidió salas de 1 a 4 años con imágenes representativas y descripciones alternadas. Implementada y [verificada](../specs/005-rooms/verification.md) en cinco anchos. Roque aprobó el diseño sin ajustes.
+**Entrega anterior aprobada — [005, Salas](../specs/005-rooms/spec.md), 26 de diciembre de 2026.** Roque pidió salas de 1 a 4 años con imágenes representativas y descripciones alternadas. Implementada y [verificada](../specs/005-rooms/verification.md) en cinco anchos. Roque aprobó el diseño sin ajustes.
+
+**Última entrega con aprobación visual — [006, Galería pública y visor](../specs/006-public-gallery/spec.md), 27 de diciembre de 2026.** Roque aprobó por ahora el diseño de la galería local con seis álbumes y 18 imágenes generadas. Ver [pruebas y pendientes](../specs/006-public-gallery/verification.md).
 
 ## Decisiones abiertas
+
+- Para 006, comprobar los anuncios con lector de pantalla.
 
 - La primera publicación contempla solo fotos públicas autorizadas. Si se necesitan álbumes privados desde el lanzamiento, revisar el alcance de la etapa 2.
 - Antes de 016, confirmar con la directora los datos institucionales y el material autorizado.
 
 ## Para retomar en otra sesión
 
-> Leé AGENTS.md, docs/PROGRESS.md, docs/ROADMAP.md y docs/ARCHITECTURE.md. Revisá Git. Prepará la especificación 006, Galería pública y visor, desde specs/_template/ y acordá el alcance con Roque antes de implementar.
+> Leé AGENTS.md, docs/PROGRESS.md, docs/ROADMAP.md y docs/ARCHITECTURE.md. Revisá Git. Retomá la [verificación de 006](../specs/006-public-gallery/verification.md) con lector de pantalla. Después acordá el alcance de 007, Novedades, con Roque.
 
 Actualizar esta página al cerrar cada entrega con el resultado, las verificaciones, las decisiones abiertas y la siguiente acción. Mantener la [hoja de ruta](ROADMAP.md) sincronizada.

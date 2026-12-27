@@ -121,26 +121,6 @@
   }
 }
 
-.section-previews {
-  padding: 1rem 0 var(--section-space);
-  text-align: center;
-}
-
-.preview-list {
-  margin-block: clamp(2rem, 4vw, 4rem);
-}
-
-.preview-list svg { width: 150px; margin: 0 auto 1rem; }
-.preview-list h2 {
-  width: fit-content;
-  margin: 0 auto .5rem;
-  scroll-margin-top: calc(var(--compact-height) + 150px);
-}
-
-.preview-list p { text-wrap: balance; max-width: 30ch; margin-inline: auto; }
-.preview-note { font-size: 1rem; color: var(--teal); }
-
-
 html:has(.vacancy-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 .vacancy-dialog {
   margin: auto;
