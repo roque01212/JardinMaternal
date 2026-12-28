@@ -16,6 +16,8 @@
 
 **[Ajuste previo a 008](../specs/007a-public-pages/spec.md), 28 de diciembre de 2026.** Inicio termina en Nosotros, que ya no figura en el menú. [Salas](http://127.0.0.1:3000/salas) y [Galería](http://127.0.0.1:3000/galeria) tienen página propia con el menú de Novedades. Plan aprobado y [pruebas completadas](../specs/007a-public-pages/verification.md). Roque aprobó visualmente las páginas y el menú de cuatro enlaces el 28/12/2026.
 
+**[008, Inscripciones y contacto](../specs/008-enrollment/spec.md), 28 de diciembre de 2026.** [Página local](http://127.0.0.1:3000/inscripciones), pie compartido y consulta editable implementados. [Verificación técnica](../specs/008-enrollment/verification.md) completa. WhatsApp configurado localmente. Inscripciones es el quinto enlace del menú principal. El pie conserva identidad y contacto. Corregido el marco al volver a Inicio. Roque aprobó la 008 el 28/12/2026. Queda validar fechas, dirección, horarios y redes antes de publicar.
+
 ## Decisiones abiertas
 
 - Para 006, comprobar los anuncios con lector de pantalla.
@@ -25,6 +27,6 @@
 
 ## Para retomar en otra sesión
 
-> Leé AGENTS.md, docs/PROGRESS.md, docs/ROADMAP.md y docs/ARCHITECTURE.md. Revisá Git. Confirmá con Roque si queda otro ajuste antes de acordar el alcance de 008. Sigue pendiente la [escucha de 006](../specs/006-public-gallery/verification.md) con lector de pantalla.
+> Leé AGENTS.md, docs/PROGRESS.md, docs/ROADMAP.md y docs/ARCHITECTURE.md. Revisá Git. Acordá con Roque el alcance de 009, inicio de sesión, dos cuentas y permisos. Sigue pendiente la [escucha de 006](../specs/006-public-gallery/verification.md) con lector de pantalla.
 
 Actualizar esta página al cerrar cada entrega con el resultado, las verificaciones, las decisiones abiertas y la siguiente acción. Mantener la [hoja de ruta](ROADMAP.md) sincronizada.

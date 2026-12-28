@@ -43,10 +43,6 @@ export function About({ about }: Pick<HomeContent, "about">) {
           </div>
         )}
       </Container>
-      <svg className="hills" viewBox="0 0 1200 100" preserveAspectRatio="none" aria-hidden="true">
-        <path fill="#d7f2ae" d="M0 45Q110 -5 300 59T730 53T1200 45V100H0Z" />
-        <path fill="#a7e3bb" d="M0 74Q150 110 350 62T790 66T1200 34V100H0Z" />
-      </svg>
     </section>
   );
 }

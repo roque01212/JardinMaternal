@@ -27,6 +27,7 @@ const pages = [
   { href: "/salas", title: "Salas" },
   { href: "/galeria", title: "Galería" },
   { href: "/novedades", title: "Novedades" },
+  { href: "/inscripciones", title: "Inscripciones" },
 ] as const;
 
 function useNavigation() {
@@ -65,7 +66,7 @@ type HeaderProps = { category: string; name: string; page?: (typeof pages)[numbe
 
 export function SiteHeader({ category, name, page }: HeaderProps) {
   const { compact, pastSky } = useNavigation();
-  const homeHref = page ? "/#inicio" : "#inicio";
+  const homeHref = page ? "/" : "#inicio";
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const [navigation, animate] = useAnimate<HTMLElement>();
@@ -81,7 +82,7 @@ export function SiteHeader({ category, name, page }: HeaderProps) {
       if (desktop.matches) {
         setOpen(false);
         if (document.activeElement === document.body) {
-          navigation.current.querySelector<HTMLElement>("[aria-current]")?.focus();
+          (navigation.current.querySelector<HTMLElement>("[aria-current]") ?? navigation.current.querySelector("a"))?.focus();
         }
       }
     }

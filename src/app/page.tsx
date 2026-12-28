@@ -1,3 +1,4 @@
+import { SiteFooter } from "../components/home/footer";
 import { About } from "../components/home/about";
 import { getHomeContent } from "../content/home";
 import { GardenScene } from "../components/garden/scene";
@@ -11,12 +12,13 @@ export default function Home() {
 
   return (
     <div className="garden home">
-      <VacancyDialog message={content.message}>
+      <VacancyDialog>
         <SiteHeader category={content.category} name={content.name} />
         <main id="inicio" tabIndex={-1}>
           <GardenScene content={content} action={<VacancyButton />} />
           <About about={content.about} />
         </main>
+        <SiteFooter />
       </VacancyDialog>
     </div>
   );

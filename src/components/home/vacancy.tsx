@@ -1,14 +1,20 @@
 "use client";
 
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
+import Link from "next/link";
+import { getEnrollment, whatsappLink } from "../../content/enrollment";
 import { ArrowRight, Copy } from "lucide-react";
 import { motion } from "motion/react";
 import { Button } from "../garden/controls";
 
 const OpenVacancy = createContext<(trigger: HTMLButtonElement) => void>(() => {});
 
-export function VacancyButton() {
+export function VacancyButton({ footer, children }: { footer?: boolean; children?: ReactNode }) {
   const open = useContext(OpenVacancy);
+  if (footer) return (
+    <button type="button" className="footer-query" aria-haspopup="dialog"
+      onClick={event => open(event.currentTarget)}>{children}</button>
+  );
   return (
     <Button className="vacancy" aria-haspopup="dialog"
       onClick={(event) => open(event.currentTarget)}>
@@ -17,7 +23,7 @@ export function VacancyButton() {
   );
 }
 
-export function VacancyDialog({ message, children }: { message: string; children: ReactNode }) {
+export function VacancyDialog({ enrollment = false, children }: { enrollment?: boolean; children: ReactNode }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
   const [visible, setVisible] = useState(false);
@@ -41,16 +47,20 @@ export function VacancyDialog({ message, children }: { message: string; children
       {children}
       <dialog className="vacancy-dialog" ref={dialog} aria-labelledby="vacancy-title"
         aria-describedby="vacancy-note" onClose={reset}>
-        {visible && <VacancyDraft message={message} close={() => dialog.current?.close()} />}
+        {visible && <VacancyDraft enrollment={enrollment} close={() => dialog.current?.close()} />}
       </dialog>
     </OpenVacancy.Provider>
   );
 }
 
-function VacancyDraft({ message, close }: { message: string; close: () => void }) {
+function VacancyDraft({ enrollment, close }: { enrollment: boolean; close: () => void }) {
+  const { message, contact } = getEnrollment();
   const field = useRef<HTMLTextAreaElement>(null);
   const [draft, setDraft] = useState(message);
   const [status, setStatus] = useState("");
+
+  const href = whatsappLink(contact.whatsapp, draft);
+  const configured = !!whatsappLink(contact.whatsapp, message);
 
   async function copy() {
     const input = field.current;
@@ -81,7 +91,12 @@ function VacancyDraft({ message, close }: { message: string; close: () => void }
         }
       }}>
       <h2 className="garden-heading" id="vacancy-title">Consultar vacantes</h2>
-      <p id="vacancy-note">Podés editar y copiar el mensaje. El sitio no lo envía ni guarda tus cambios.</p>
+      <p id="vacancy-note">
+        {configured
+          ? "Podés editar el mensaje. Vos decidís si lo enviás desde WhatsApp."
+          : "El número de WhatsApp está por confirmar. Por ahora podés editar y copiar el mensaje."}
+        {" "}Evitá incluir datos de menores.
+      </p>
       <label htmlFor="vacancy-message">Tu mensaje</label>
       <textarea id="vacancy-message" ref={field} rows={5} value={draft}
         onChange={(event) => {
@@ -89,8 +104,14 @@ function VacancyDraft({ message, close }: { message: string; close: () => void }
           setStatus("");
         }} />
       <p role="status">{status}</p>
+      {!enrollment && <Link className="enrollment-link" href="/inscripciones" onClick={close}>
+        Ver inscripciones y preguntas frecuentes
+      </Link>}
       <div className="draft-actions">
-        <Button disabled={!draft.trim()} onClick={copy}><Copy size={20} aria-hidden="true" /> Copiar mensaje</Button>
+        {configured && <Button disabled={!href} onClick={() => {
+          if (href) window.open(href, "_blank", "noopener,noreferrer");
+        }}>Continuar en WhatsApp</Button>}
+        <Button variant={configured ? "secondary" : "primary"} disabled={!draft.trim()} onClick={copy}><Copy size={20} aria-hidden="true" /> Copiar mensaje</Button>
         <Button variant="secondary" onClick={close}>Cerrar</Button>
       </div>
     </motion.div>

@@ -1,5 +1,5 @@
 .about {
-  padding-top: clamp(2rem, 4vw, 4rem);
+  padding-block: clamp(2rem, 4vw, 4rem) 2rem;
   background: linear-gradient(white 30%, var(--sky));
 }
 
@@ -49,7 +49,6 @@
 .pillars li:nth-child(5) .pillar-art::before { background: #ffe6c9; }
 .pillars li:nth-child(6) .pillar-art::before { background: #e5e2ff; }
 .pillar-art > div { position: relative; }
-.hills { width: 100%; height: clamp(48px, 8vw, 140px); margin-top: 2rem; }
 
 @media (min-width: 768px) {
   .pillars { grid-template-columns: repeat(2, minmax(0, 1fr)); }

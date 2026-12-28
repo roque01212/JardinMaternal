@@ -28,7 +28,7 @@ Objetivo. Validar la experiencia de las familias con contenido de ejemplo reempl
 | [006](../specs/006-public-gallery/spec.md) | Galería pública y visor | Reutilizar Next.js, React, Lucide React y Motion con fotos de ejemplo | [Diseño aprobado por ahora, pendiente prueba con lector de pantalla](../specs/006-public-gallery/verification.md) |
 | [007](../specs/007-news/spec.md) | Novedades en página independiente | Next.js, React y componentes de 002 y 003 | [Completada](../specs/007-news/verification.md) |
 | [Ajuste de 007](../specs/007a-public-pages/spec.md) | Salas y Galería independientes y menú de cuatro enlaces | Reutilizar Next.js y componentes de 005 a 007 | [Aprobado](../specs/007a-public-pages/verification.md) |
-| 008 | Inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página | Usar el sistema de diseño y enlaces de contacto | Pendiente |
+| [008](../specs/008-enrollment/spec.md) | Inscripciones, preguntas frecuentes, ubicación, WhatsApp y pie de página | Inscripciones en el menú y WhatsApp en el pie | [Aprobada](../specs/008-enrollment/verification.md) |
 
 Cierre. Recorrido completo desde la portada hasta una consulta, revisión de cada sección en ambos tamaños, navegación por teclado y estados sin contenido comprobados.
 

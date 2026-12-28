@@ -1,3 +1,5 @@
+import { SiteFooter } from "./footer";
+import { VacancyDialog } from "./vacancy";
 import type { ReactNode } from "react";
 import { getHomeContent } from "../../content/home";
 import { Container } from "../garden/controls";
@@ -7,7 +9,7 @@ import "../garden/theme.css";
 import "../../app/home.css";
 
 type InteriorProps = {
-  page: "/salas" | "/galeria" | "/novedades";
+  page: "/salas" | "/galeria" | "/novedades" | "/inscripciones";
   children: ReactNode;
 };
 
@@ -15,8 +17,11 @@ export function Interior({ page, children }: InteriorProps) {
   const { category, name } = getHomeContent();
   return (
     <div className="garden home interior">
-      <SiteHeader category={category} name={name} page={page} />
-      <main>{children}</main>
+      <VacancyDialog enrollment={page === "/inscripciones"}>
+        <SiteHeader category={category} name={name} page={page} />
+        <main>{children}</main>
+        <SiteFooter />
+      </VacancyDialog>
     </div>
   );
 }

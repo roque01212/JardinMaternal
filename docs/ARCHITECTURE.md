@@ -34,7 +34,7 @@ Una entrega puede necesitar configuración sin añadir paquetes. Por ejemplo, en
 
 ## Límites de la aplicación
 
-- Sitio público en `/`, `/salas`, `/galeria` y `/novedades` con detalles por publicación. Prever enlaces internos a las secciones de inicio.
+- Sitio público en `/`, `/salas`, `/inscripciones`, `/galeria` y `/novedades` con detalles de álbumes y noticias. Prever enlaces internos a las secciones de inicio.
 - Panel adaptable a celular en `/admin`. La edición de contenido y la gestión de cuentas requieren permisos diferenciados.
 - En la etapa 1 los componentes reciben datos de ejemplo desde funciones de lectura separadas de la interfaz. En la etapa 2 se conectan esas funciones al origen persistente y se incorporan las operaciones de edición.
 - Los datos y el acceso se definen en [modelo conceptual](DATABASE.md) y [privacidad](SECURITY.md). El posible portal familiar queda fuera del primer lanzamiento.

@@ -146,6 +146,7 @@ html:has(.vacancy-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
 }
 
 .vacancy-draft [role="status"] { margin-top: 1rem; color: var(--teal); font-weight: 800; }
+.enrollment-link { display: inline-block; padding-block: .6rem; color: var(--blue); font-weight: 800; text-decoration: underline; }
 .draft-actions { display: flex; gap: 1rem; flex-wrap: wrap; padding-top: .75rem; }
 .draft-actions button { flex-grow: 1; padding-inline: 1rem; }
 

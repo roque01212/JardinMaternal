@@ -1,0 +1,48 @@
+.enrollment { text-align: center; max-width: 1180px; }
+.enrollment section + section { margin-top: var(--section-space); }
+.enrollment-steps {
+  display: grid;
+  gap: 2rem;
+  margin: 2rem auto;
+  position: relative;
+}
+.enrollment-steps li { display: flex; gap: .8rem; align-items: flex-start; text-align: left; }
+.enrollment-steps svg { width: clamp(62px, 17vw, 112px); flex: none; color: #ffedb3; }
+.enrollment-steps li:nth-child(2) svg { color: #c9f0df; }
+.enrollment-steps li:last-child svg { color: #f4dfff; }
+.enrollment-steps p { margin-top: .6rem; text-wrap: pretty; }
+.enrollment-steps h3 { font-size: clamp(1.3rem, 2vw, 1.7rem); }
+.enrollment .vacancy { margin-top: 0; }
+.questions { max-width: 800px; margin-inline: auto; }
+.questions h2 { margin-bottom: 1.5rem; }
+.questions details { text-align: left; border-bottom: 2px solid #c0e6f4; }
+.questions summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  padding: 1.15rem .35rem;
+  color: var(--blue);
+  font-weight: 800;
+  cursor: pointer;
+}
+.questions summary::-webkit-details-marker { display: none; }
+.questions summary svg { flex: none; }
+.questions details[open] svg { transform: rotate(45deg); }
+.questions p { padding: 0 .35rem 1.25rem; max-width: 62ch; }
+.enrollment-location .garden-location { width: fit-content; margin: 1rem auto; text-align: left; }
+@media (min-width: 820px) {
+  .enrollment-steps { grid-template-columns: repeat(3, 1fr); }
+  .enrollment-steps::before {
+    content: "";
+    position: absolute;
+    inset: 54px 17% auto;
+    border-top: 4px dotted #81c5d9;
+  }
+  .enrollment-steps li { position: relative; display: block; text-align: center; }
+  .enrollment-steps svg { width: 140px; margin: 0 auto 1rem; background: var(--sky); }
+  .enrollment-steps p { max-width: 34ch; margin-inline: auto; }
+}
+@media (max-width: 480px) {
+  .interior:has(.enrollment) .page-masthead .garden-title { font-size: clamp(1.65rem, 8vw, 2.25rem); }
+}

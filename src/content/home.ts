@@ -85,7 +85,6 @@ export function getHomeContent() {
     name: "Ángel de la Guarda",
     tagline: "Crecer, jugar y descubrir juntos cada día.",
     fishingAlt: "Juego de pesca con peces de papel de colores y una caña de madera",
-    message: "Hola, quisiera consultar por la disponibilidad de vacantes en el Jardín Maternal Ángel de la Guarda. ¡Muchas gracias!",
     about,
     rooms,
   };
