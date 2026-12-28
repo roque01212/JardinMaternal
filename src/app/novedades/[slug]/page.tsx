@@ -17,7 +17,7 @@ export default async function NewsDetail({ params }: Props) {
   return (
     <article className="news-detail">
       <ButtonLink href="/novedades"><ArrowLeft aria-hidden size={18} /> Volver a Novedades</ButtonLink>
-      <p className="news-note">Publicación de ejemplo con información ficticia.</p>
+      <p className="page-note">Publicación de ejemplo con información ficticia.</p>
       <StoryDate date={post.date} />
       <h1 className="garden-heading">{post.title}</h1>
       <p><strong>{post.summary}</strong></p>

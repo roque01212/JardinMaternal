@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useAnimate } from "motion/react";
@@ -23,36 +23,25 @@ function GardenLogo({ category, name, href }: { category: string; name: string; 
   );
 }
 
-type Destination = { id: string; title: string };
+const pages = [
+  { href: "/salas", title: "Salas" },
+  { href: "/galeria", title: "Galería" },
+  { href: "/novedades", title: "Novedades" },
+] as const;
 
-function useNavigation(destinations: Destination[], news: boolean) {
-  const [active, setActive] = useState("inicio");
+function useNavigation() {
   const [compact, setCompact] = useState(false);
   const [pastSky, setPastSky] = useState(false);
 
   useEffect(() => {
-    const titles = news ? [] : destinations.slice(1).map(({ id }) => document.getElementById(id)!);
-
-    function sync() {
-      if (news) return;
-      const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
-      const threshold = Math.max(120, innerHeight * 0.35);
-      const current = atEnd ? titles.at(-1)
-        : titles.findLast((title) => title.getBoundingClientRect().top <= threshold);
-      setActive(current?.id ?? "inicio");
-    }
-
     function followHash() {
       document.getElementById(location.hash.slice(1))?.focus({ preventScroll: true });
-      sync();
     }
 
     function onScroll() {
       setCompact(window.scrollY > 20);
-      sync();
     }
 
-    window.addEventListener("resize", sync);
     const sky = document.querySelector("#inicio .sky-scene");
     const skyObserver = new IntersectionObserver(([entry]) => {
       setPastSky(!entry.isIntersecting);
@@ -63,27 +52,20 @@ function useNavigation(destinations: Destination[], news: boolean) {
     onScroll();
     followHash();
     return () => {
-      window.removeEventListener("resize", sync);
       skyObserver.disconnect();
       window.removeEventListener("hashchange", followHash);
       window.removeEventListener("scroll", onScroll);
     };
-  }, [destinations, news]);
+  }, []);
 
-  return { active, compact, pastSky };
+  return { compact, pastSky };
 }
 
-type HeaderProps = { category: string; name: string; about: string; news?: boolean };
+type HeaderProps = { category: string; name: string; page?: (typeof pages)[number]["href"] };
 
-export function SiteHeader({ category, name, about, news = false }: HeaderProps) {
-  const destinations = useMemo(() => [
-    { id: "inicio", title: "Inicio" },
-    { id: "nosotros", title: about },
-    { id: "salas", title: "Salas" },
-    { id: "galeria", title: "Galería" },
-  ], [about]);
-  const { active, compact, pastSky } = useNavigation(destinations, news);
-  const prefix = news ? "/" : "";
+export function SiteHeader({ category, name, page }: HeaderProps) {
+  const { compact, pastSky } = useNavigation();
+  const homeHref = page ? "/#inicio" : "#inicio";
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const [navigation, animate] = useAnimate<HTMLElement>();
@@ -118,7 +100,7 @@ export function SiteHeader({ category, name, about, news = false }: HeaderProps)
 
   return (
     <header className={compact ? "site-header compact" : "site-header"}
-      data-past-sky={pastSky || (news && compact)}
+      data-past-sky={pastSky || (!!page && compact)}
       onKeyDown={(event) => {
         if (open && event.key === "Escape") {
           setOpen(false);
@@ -126,19 +108,19 @@ export function SiteHeader({ category, name, about, news = false }: HeaderProps)
         }
       }}>
       <Container className="header-row">
-        <GardenLogo category={category} name={name} href={`${prefix}#inicio`} />
+        <GardenLogo category={category} name={name} href={homeHref} />
         <button className="menu-toggle" type="button" ref={toggle} aria-expanded={open}
           aria-label={open ? "Cerrar menú" : "Abrir menú"} aria-controls="site-nav"
           onClick={() => setOpen(!open)}>
           {open ? <X aria-hidden="true" /> : <Menu aria-hidden="true" />}
         </button>
         <nav aria-label="Principal" id="site-nav" className={open ? "expanded" : ""} ref={navigation}>
-          {destinations.map(({ id, title }) => (
-            <a key={id} href={`${prefix}#${id}`} aria-current={!news && active === id ? "location" : undefined}
-              onClick={() => setOpen(false)}>{title}</a>
+          <a href={homeHref} aria-current={page ? undefined : "page"}
+            onClick={() => setOpen(false)}>Inicio</a>
+          {pages.map(({ href, title }) => (
+            <Link key={href} href={href} aria-current={page === href ? "page" : undefined}
+              onClick={() => setOpen(false)}>{title}</Link>
           ))}
-          <Link href="/novedades" aria-current={news ? "page" : undefined}
-            onClick={() => setOpen(false)}>Novedades</Link>
         </nav>
       </Container>
     </header>

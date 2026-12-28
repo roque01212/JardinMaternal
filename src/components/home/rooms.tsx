@@ -5,12 +5,8 @@ import { VacancyButton } from "./vacancy";
 
 export function Rooms({ rooms }: Pick<HomeContent, "rooms">) {
   return (
-    <section className="rooms" aria-labelledby="salas">
+    <div className="rooms">
       <Container>
-        <h2 className="garden-heading" id="salas" tabIndex={-1}>Nuestras salas</h2>
-        <p className="rooms-note">
-          {rooms.length ? "Imágenes ilustrativas y textos de ejemplo" : "Estamos preparando la información de las salas"}
-        </p>
         {rooms.map(({ id, title, image, description }) => (
           <article key={id} className="room-row">
             {image && (
@@ -19,13 +15,13 @@ export function Rooms({ rooms }: Pick<HomeContent, "rooms">) {
               </div>
             )}
             <div className="room-copy">
-              <h3 className="garden-subtitle">{title}</h3>
+              <h2 className="garden-subtitle">{title}</h2>
               {description && <p>{description}</p>}
             </div>
           </article>
         ))}
         <VacancyButton />
       </Container>
-    </section>
+    </div>
   );
 }

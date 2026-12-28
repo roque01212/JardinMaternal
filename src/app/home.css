@@ -154,19 +154,58 @@ html:has(.vacancy-dialog[open]) { overflow: hidden; scrollbar-gutter: stable; }
   .home #site-nav, .vacancy-draft { transform: none !important; opacity: 1 !important; }
 }
 
+.room-frame {
+  border-radius: 52% 48% 44% 56% / 52% 38% 62% 48%;
+  background: #bcefff;
+  transform: rotate(-5deg);
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+}
+
+.room-frame img {
+  width: 100%;
+  border-radius: inherit;
+  border: 6px solid white;
+  transform: rotate(5deg);
+  box-shadow: 0 6px 18px #17365d17;
+}
+
+.interior {
+  min-height: 100dvh;
+  background: var(--sky);
+  overflow-wrap: anywhere;
+}
+.interior main { padding-bottom: var(--section-space); }
+.page-sky {
+  padding-top: var(--header-height);
+  background: linear-gradient(#bceaff, var(--sky));
+  text-align: center;
+  text-wrap: balance;
+}
+.page-sky .cloud-divider { height: clamp(60px, 7vw, 110px); color: var(--sky); }
+.page-masthead {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding-block: .75rem;
+}
+.page-masthead img { width: clamp(72px, 9vw, 126px); transform: rotate(9deg); }
+.page-masthead svg { width: clamp(32px, 4vw, 64px); transform: rotate(-15deg); }
+.page-masthead .garden-title { font-size: clamp(2.25rem, 5vw, 4.5rem); }
+.page-note { margin-top: .65rem; font-size: 1rem; font-weight: 700; color: var(--ink); }
+
+@media (max-width: 639px) {
+  .page-masthead { gap: .25rem; }
+  .page-masthead svg { flex: 0 0 28px; }
+  .page-masthead img { width: 17vw; }
+}
+
 .rooms {
-  background: linear-gradient(#a7e3bb, #f4fff8 18rem, white 44rem);
-  padding-block: clamp(2rem, 4vw, 4rem);
   text-align: center;
 }
 
-#salas {
-  width: fit-content;
-  margin-inline: auto;
-  scroll-margin-top: calc(var(--compact-height) + 2rem);
-}
-
-.rooms-note { margin: .75rem auto 2.5rem; font-size: 1rem; }
 .room-row {
   display: grid;
   align-items: center;

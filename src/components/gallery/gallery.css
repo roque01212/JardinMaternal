@@ -1,32 +1,14 @@
-.garden.gallery-page, .home .albums {
-  background: linear-gradient(white, var(--sky) 26rem);
-  min-height: 100svh;
+.albums, .album-detail { text-align: center; }
+.album-detail {
+  width: min(1280px, 100% - 2 * var(--gutter));
+  margin-inline: auto;
+  padding-top: calc(var(--header-height) + 1.5rem);
 }
-
-.gallery-back {
-  display: inline-flex;
-  align-items: center;
-  min-height: 48px;
-  margin-top: 1rem;
-  gap: .5rem;
-  font-weight: 800;
-  color: var(--blue);
-}
-.gallery-back:hover { text-decoration: underline; }
-
-.albums, .album-detail {
-  padding-block: 1.5rem var(--section-space);
-  text-align: center;
-}
+.gallery-page .page-masthead svg { width: clamp(64px, 9vw, 120px); flex-basis: auto; transform: none; }
+.gallery-page a, .thumbnail { scroll-margin-top: var(--header-height); }
 .album-detail h1 { margin: .5rem auto 1rem; }
 .album-detail > p { text-wrap: balance; }
 .album-detail > .garden-action { margin-top: 1rem; }
-#galeria {
-  width: fit-content;
-  margin-inline: auto;
-  scroll-margin-top: calc(var(--compact-height, 0px) + 1.5rem);
-}
-#galeria svg { width: 6rem; margin: auto; }
 .example-note { margin: .75rem auto 2rem; font-size: 1rem; color: var(--teal); }
 
 .album-grid {
@@ -34,9 +16,9 @@
   grid-template-columns: minmax(0, 1fr);
   width: min(1160px, 100% - 2 * var(--gutter));
   gap: 3rem clamp(1.5rem, 3vw, 3rem);
-  margin: 3rem auto;
+  margin: 2rem auto 0;
 }
-.gallery-page .album-grid { width: min(1160px, 100%); }
+.album-detail .album-grid { width: min(1160px, 100%); }
 .album-cover {
   --tilt: -3deg;
   --tape: #ffcca9;
